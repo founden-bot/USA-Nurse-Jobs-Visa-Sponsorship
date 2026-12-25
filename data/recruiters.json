@@ -1,0 +1,61 @@
+{
+ "source": "NursingJobs.Now (https://nursingjobs.now)",
+ "license": "CC BY 4.0",
+ "updated": "2026-12-25",
+ "recruiters": [
+  {
+   "name": "MedPro International",
+   "pays": "Green card sponsorship for you and your family, NCLEX and English training, and your flight to its orientation in Florida",
+   "contract": null,
+   "apply_before_nclex": true,
+   "asks": null,
+   "from": null,
+   "url": "https://nursingjobs.now/agencies-that-sponsor-foreign-nurses?intro=sponsor-agencies-partner-lead-abroad.medpro-international&utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "name": "Interstaff",
+   "pays": "Your own visa fees, the NCLEX exam and a three-month review course",
+   "contract": null,
+   "apply_before_nclex": false,
+   "asks": "You must hold an active license for your profession where you trained and have worked in a hospital for at least a year and still do.",
+   "from": null,
+   "url": "https://nursingjobs.now/agencies-that-sponsor-foreign-nurses?intro=sponsor-agencies-partner-lead-abroad.interstaff&utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "name": "Wayne Staffing USA",
+   "pays": null,
+   "contract": null,
+   "apply_before_nclex": false,
+   "asks": null,
+   "from": "36 countries it lists, among them the Philippines, Nepal, India, Kenya, Ghana, Nigeria and Jamaica",
+   "url": "https://nursingjobs.now/agencies-that-sponsor-foreign-nurses?intro=sponsor-agencies-partner-lead-abroad.wayne-staffing-usa&utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "name": "Avant Healthcare Professionals",
+   "pays": "Visa and license fees, an NCLEX-RN review course and your flight, if you complete the contract",
+   "contract": null,
+   "apply_before_nclex": true,
+   "asks": "You must hold an active license for your profession where you trained and work in a hospital now.",
+   "from": "More than 70 countries",
+   "url": "https://nursingjobs.now/agencies-that-sponsor-foreign-nurses?intro=sponsor-agencies-partner-lead-abroad.avant-healthcare-professionals&utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "name": "Elite365 International Nursing",
+   "pays": "Its own NCLEX course, your travel to the US and housing for the first 60 days",
+   "contract": "3 years",
+   "apply_before_nclex": true,
+   "asks": "You must hold an active license for your profession where you trained and work in a hospital now.",
+   "from": "The Philippines, Mexico, Nepal, Africa and many other countries",
+   "url": "https://nursingjobs.now/agencies-that-sponsor-foreign-nurses?intro=sponsor-agencies-partner-lead-abroad.elite365-international-nursing&utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "name": "Conexus MedStaff",
+   "pays": null,
+   "contract": "3 years",
+   "apply_before_nclex": false,
+   "asks": "You must have worked in a hospital.",
+   "from": "From the Philippines to Kenya, Canada and the Middle East",
+   "url": "https://nursingjobs.now/agencies-that-sponsor-foreign-nurses?intro=sponsor-agencies-partner-lead-abroad.conexus-medstaff&utm_source=github&utm_medium=nurse-visa-list"
+  }
+ ]
+}

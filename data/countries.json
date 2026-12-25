@@ -1,0 +1,567 @@
+{
+ "source": "NursingJobs.Now (https://nursingjobs.now)",
+ "license": "CC BY 4.0",
+ "updated": "2026-12-25",
+ "countries": [
+  {
+   "country": "Philippines",
+   "code": "PH",
+   "green_card_visa": "open",
+   "green_card_line_behind": "3 years, 1 month",
+   "visa_bulletin": "January 2027",
+   "nclex_center": true,
+   "english_test": "You need an English test for VisaScreen, because nurses who trained in the Philippines are not exempt.",
+   "nclex_rn_first_time": {
+    "year": 2025,
+    "candidates": 22793,
+    "passed": 10433,
+    "rate": 0.45772824990128547
+   },
+   "url": "https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/philippines?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "country": "India",
+   "code": "IN",
+   "green_card_visa": "open",
+   "green_card_line_behind": "12 years, 7 months",
+   "visa_bulletin": "January 2027",
+   "nclex_center": true,
+   "english_test": "You need an English test for VisaScreen, because nurses who trained in India are not exempt.",
+   "nclex_rn_first_time": {
+    "year": 2025,
+    "candidates": 4866,
+    "passed": 1622,
+    "rate": 0.3333333333333333
+   },
+   "url": "https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/india?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "country": "Kenya",
+   "code": "KE",
+   "green_card_visa": "open",
+   "green_card_line_behind": "2 years, 4 months",
+   "visa_bulletin": "January 2027",
+   "nclex_center": true,
+   "english_test": "You need an English test for VisaScreen, because nurses who trained in Kenya are not exempt.",
+   "nclex_rn_first_time": {
+    "year": 2025,
+    "candidates": 4096,
+    "passed": 2383,
+    "rate": 0.581787109375
+   },
+   "url": "https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/kenya?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "country": "South Korea",
+   "code": "KR",
+   "green_card_visa": "open",
+   "green_card_line_behind": "2 years, 4 months",
+   "visa_bulletin": "January 2027",
+   "nclex_center": false,
+   "english_test": "You need an English test for VisaScreen, because nurses who trained in South Korea are not exempt.",
+   "nclex_rn_first_time": {
+    "year": 2025,
+    "candidates": 2485,
+    "passed": 1450,
+    "rate": 0.5835010060362174
+   },
+   "url": "https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/south-korea?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "country": "Nepal",
+   "code": "NP",
+   "green_card_visa": "pause-ended",
+   "green_card_line_behind": "2 years, 4 months",
+   "visa_bulletin": "January 2027",
+   "nclex_center": false,
+   "english_test": "You need an English test for VisaScreen, because nurses who trained in Nepal are not exempt.",
+   "nclex_rn_first_time": {
+    "year": 2025,
+    "candidates": 2407,
+    "passed": 1262,
+    "rate": 0.5243041130037391
+   },
+   "url": "https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/nepal?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "country": "Ghana",
+   "code": "GH",
+   "green_card_visa": "pause-ended",
+   "green_card_line_behind": "2 years, 4 months",
+   "visa_bulletin": "January 2027",
+   "nclex_center": false,
+   "english_test": "You need an English test for VisaScreen, because nurses who trained in Ghana are not exempt.",
+   "nclex_rn_first_time": {
+    "year": 2025,
+    "candidates": 2236,
+    "passed": 1222,
+    "rate": 0.5465116279069767
+   },
+   "url": "https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/ghana?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "country": "Nigeria",
+   "code": "NG",
+   "green_card_visa": "suspended",
+   "green_card_line_behind": "2 years, 4 months",
+   "visa_bulletin": "January 2027",
+   "nclex_center": false,
+   "english_test": "You need an English test for VisaScreen, because nurses who trained in Nigeria are not exempt.",
+   "nclex_rn_first_time": {
+    "year": 2025,
+    "candidates": 1983,
+    "passed": 1079,
+    "rate": 0.5441250630358043
+   },
+   "url": "https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/nigeria?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "country": "Haiti",
+   "code": "HT",
+   "green_card_visa": "suspended",
+   "green_card_line_behind": "2 years, 4 months",
+   "visa_bulletin": "January 2027",
+   "nclex_center": false,
+   "english_test": "You need an English test for VisaScreen, because nurses who trained in Haiti are not exempt.",
+   "nclex_rn_first_time": {
+    "year": 2025,
+    "candidates": 724,
+    "passed": 244,
+    "rate": 0.3370165745856354
+   },
+   "url": "https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/haiti?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "country": "Pakistan",
+   "code": "PK",
+   "green_card_visa": "pause-ended",
+   "green_card_line_behind": "2 years, 4 months",
+   "visa_bulletin": "January 2027",
+   "nclex_center": true,
+   "english_test": "You need an English test for VisaScreen, because nurses who trained in Pakistan are not exempt.",
+   "nclex_rn_first_time": {
+    "year": 2025,
+    "candidates": 692,
+    "passed": 336,
+    "rate": 0.48554913294797686
+   },
+   "url": "https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/pakistan?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "country": "Brazil",
+   "code": "BR",
+   "green_card_visa": "pause-ended",
+   "green_card_line_behind": "2 years, 4 months",
+   "visa_bulletin": "January 2027",
+   "nclex_center": true,
+   "english_test": "You need an English test for VisaScreen, because nurses who trained in Brazil are not exempt.",
+   "nclex_rn_first_time": {
+    "year": 2025,
+    "candidates": 574,
+    "passed": 211,
+    "rate": 0.367595818815331
+   },
+   "url": "https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/brazil?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "country": "Jamaica",
+   "code": "JM",
+   "green_card_visa": "pause-ended",
+   "green_card_line_behind": "2 years, 4 months",
+   "visa_bulletin": "January 2027",
+   "nclex_center": false,
+   "english_test": "You need an English test for VisaScreen, because nurses who trained in Jamaica are not exempt.",
+   "nclex_rn_first_time": {
+    "year": 2025,
+    "candidates": 506,
+    "passed": 254,
+    "rate": 0.5019762845849802
+   },
+   "url": "https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/jamaica?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "country": "Mexico",
+   "code": "MX",
+   "green_card_visa": "open",
+   "green_card_line_behind": "2 years, 4 months",
+   "visa_bulletin": "January 2027",
+   "nclex_center": true,
+   "english_test": "You need an English test for VisaScreen, because nurses who trained in Mexico are not exempt.",
+   "nclex_rn_first_time": {
+    "year": 2025,
+    "candidates": 464,
+    "passed": 165,
+    "rate": 0.35560344827586204
+   },
+   "url": "https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/mexico?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "country": "China",
+   "code": "CN",
+   "green_card_visa": "open",
+   "green_card_line_behind": "3 years, 6 months",
+   "visa_bulletin": "January 2027",
+   "nclex_center": false,
+   "english_test": "You need an English test for VisaScreen, because nurses who trained in China are not exempt.",
+   "nclex_rn_first_time": {
+    "year": 2025,
+    "candidates": 451,
+    "passed": 214,
+    "rate": 0.4745011086474501
+   },
+   "url": "https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/china?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "country": "Thailand",
+   "code": "TH",
+   "green_card_visa": "pause-ended",
+   "green_card_line_behind": "2 years, 4 months",
+   "visa_bulletin": "January 2027",
+   "nclex_center": false,
+   "english_test": "You need an English test for VisaScreen, because nurses who trained in Thailand are not exempt.",
+   "nclex_rn_first_time": {
+    "year": 2025,
+    "candidates": 363,
+    "passed": 130,
+    "rate": 0.3581267217630854
+   },
+   "url": "https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/thailand?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "country": "Taiwan",
+   "code": "TW",
+   "green_card_visa": "open",
+   "green_card_line_behind": "2 years, 4 months",
+   "visa_bulletin": "January 2027",
+   "nclex_center": true,
+   "english_test": "You need an English test for VisaScreen, because nurses who trained in Taiwan are not exempt.",
+   "nclex_rn_first_time": {
+    "year": 2025,
+    "candidates": 360,
+    "passed": 225,
+    "rate": 0.625
+   },
+   "url": "https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/taiwan?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "country": "Iran",
+   "code": "IR",
+   "green_card_visa": "suspended",
+   "green_card_line_behind": "2 years, 4 months",
+   "visa_bulletin": "January 2027",
+   "nclex_center": false,
+   "english_test": "You need an English test for VisaScreen, because nurses who trained in Iran are not exempt.",
+   "nclex_rn_first_time": {
+    "year": 2025,
+    "candidates": 357,
+    "passed": 252,
+    "rate": 0.7058823529411765
+   },
+   "url": "https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/iran?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "country": "Zambia",
+   "code": "ZM",
+   "green_card_visa": "suspended",
+   "green_card_line_behind": "2 years, 4 months",
+   "visa_bulletin": "January 2027",
+   "nclex_center": false,
+   "english_test": "You need an English test for VisaScreen, because nurses who trained in Zambia are not exempt.",
+   "nclex_rn_first_time": {
+    "year": 2025,
+    "candidates": 307,
+    "passed": 150,
+    "rate": 0.48859934853420195
+   },
+   "url": "https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/zambia?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "country": "Zimbabwe",
+   "code": "ZW",
+   "green_card_visa": "suspended",
+   "green_card_line_behind": "2 years, 4 months",
+   "visa_bulletin": "January 2027",
+   "nclex_center": false,
+   "english_test": "You need an English test for VisaScreen, because nurses who trained in Zimbabwe are not exempt.",
+   "nclex_rn_first_time": {
+    "year": 2025,
+    "candidates": 297,
+    "passed": 143,
+    "rate": 0.48148148148148145
+   },
+   "url": "https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/zimbabwe?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "country": "Cameroon",
+   "code": "CM",
+   "green_card_visa": "pause-ended",
+   "green_card_line_behind": "2 years, 4 months",
+   "visa_bulletin": "January 2027",
+   "nclex_center": false,
+   "english_test": "You need an English test for VisaScreen, because nurses who trained in Cameroon are not exempt.",
+   "nclex_rn_first_time": {
+    "year": 2025,
+    "candidates": 296,
+    "passed": 76,
+    "rate": 0.25675675675675674
+   },
+   "url": "https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/cameroon?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "country": "Colombia",
+   "code": "CO",
+   "green_card_visa": "pause-ended",
+   "green_card_line_behind": "2 years, 4 months",
+   "visa_bulletin": "January 2027",
+   "nclex_center": false,
+   "english_test": "You need an English test for VisaScreen, because nurses who trained in Colombia are not exempt.",
+   "nclex_rn_first_time": {
+    "year": 2025,
+    "candidates": 283,
+    "passed": 130,
+    "rate": 0.45936395759717313
+   },
+   "url": "https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/colombia?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "country": "Canada",
+   "code": "CA",
+   "green_card_visa": "open",
+   "green_card_line_behind": "2 years, 4 months",
+   "visa_bulletin": "January 2027",
+   "nclex_center": true,
+   "english_test": "You do not need an English test for VisaScreen if you trained outside Quebec. If you trained in Quebec, you do.",
+   "nclex_rn_first_time": {
+    "year": 2025,
+    "candidates": 279,
+    "passed": 236,
+    "rate": 0.8458781362007168
+   },
+   "url": "https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/canada?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "country": "Jordan",
+   "code": "JO",
+   "green_card_visa": "pause-ended",
+   "green_card_line_behind": "2 years, 4 months",
+   "visa_bulletin": "January 2027",
+   "nclex_center": true,
+   "english_test": "You need an English test for VisaScreen, because nurses who trained in Jordan are not exempt.",
+   "nclex_rn_first_time": {
+    "year": 2025,
+    "candidates": 259,
+    "passed": 163,
+    "rate": 0.6293436293436293
+   },
+   "url": "https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/jordan?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "country": "Ethiopia",
+   "code": "ET",
+   "green_card_visa": "pause-ended",
+   "green_card_line_behind": "2 years, 4 months",
+   "visa_bulletin": "January 2027",
+   "nclex_center": false,
+   "english_test": "You need an English test for VisaScreen, because nurses who trained in Ethiopia are not exempt.",
+   "nclex_rn_first_time": {
+    "year": 2025,
+    "candidates": 255,
+    "passed": 107,
+    "rate": 0.4196078431372549
+   },
+   "url": "https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/ethiopia?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "country": "United Kingdom",
+   "code": "GB",
+   "green_card_visa": "open",
+   "green_card_line_behind": "2 years, 4 months",
+   "visa_bulletin": "January 2027",
+   "nclex_center": true,
+   "english_test": "You do not need an English test for VisaScreen: nurses who trained in the United Kingdom are exempt.",
+   "nclex_rn_first_time": {
+    "year": 2025,
+    "candidates": 240,
+    "passed": 112,
+    "rate": 0.4666666666666667
+   },
+   "url": "https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/united-kingdom?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "country": "Israel",
+   "code": "IL",
+   "green_card_visa": "open",
+   "green_card_line_behind": "2 years, 4 months",
+   "visa_bulletin": "January 2027",
+   "nclex_center": true,
+   "english_test": "You need an English test for VisaScreen, because nurses who trained in Israel are not exempt.",
+   "nclex_rn_first_time": {
+    "year": 2025,
+    "candidates": 184,
+    "passed": 126,
+    "rate": 0.6847826086956522
+   },
+   "url": "https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/israel?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "country": "Egypt",
+   "code": "EG",
+   "green_card_visa": "pause-ended",
+   "green_card_line_behind": "2 years, 4 months",
+   "visa_bulletin": "January 2027",
+   "nclex_center": false,
+   "english_test": "You need an English test for VisaScreen, because nurses who trained in Egypt are not exempt.",
+   "nclex_rn_first_time": {
+    "year": 2025,
+    "candidates": 173,
+    "passed": 119,
+    "rate": 0.6878612716763006
+   },
+   "url": "https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/egypt?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "country": "South Africa",
+   "code": "ZA",
+   "green_card_visa": "open",
+   "green_card_line_behind": "2 years, 4 months",
+   "visa_bulletin": "January 2027",
+   "nclex_center": true,
+   "english_test": "You need an English test for VisaScreen, because nurses who trained in South Africa are not exempt.",
+   "nclex_rn_first_time": {
+    "year": 2025,
+    "candidates": 125,
+    "passed": 34,
+    "rate": 0.272
+   },
+   "url": "https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/south-africa?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "country": "Uganda",
+   "code": "UG",
+   "green_card_visa": "pause-ended",
+   "green_card_line_behind": "2 years, 4 months",
+   "visa_bulletin": "January 2027",
+   "nclex_center": false,
+   "english_test": "You need an English test for VisaScreen, because nurses who trained in Uganda are not exempt.",
+   "nclex_rn_first_time": {
+    "year": 2025,
+    "candidates": 119,
+    "passed": 75,
+    "rate": 0.6302521008403361
+   },
+   "url": "https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/uganda?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "country": "Australia",
+   "code": "AU",
+   "green_card_visa": "open",
+   "green_card_line_behind": "2 years, 4 months",
+   "visa_bulletin": "January 2027",
+   "nclex_center": true,
+   "english_test": "You do not need an English test for VisaScreen: nurses who trained in Australia are exempt.",
+   "nclex_rn_first_time": {
+    "year": 2025,
+    "candidates": 116,
+    "passed": 60,
+    "rate": 0.5172413793103449
+   },
+   "url": "https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/australia?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "country": "Bangladesh",
+   "code": "BD",
+   "green_card_visa": "pause-ended",
+   "green_card_line_behind": "2 years, 4 months",
+   "visa_bulletin": "January 2027",
+   "nclex_center": false,
+   "english_test": "You need an English test for VisaScreen, because nurses who trained in Bangladesh are not exempt.",
+   "nclex_rn_first_time": {
+    "year": 2025,
+    "candidates": 114,
+    "passed": 74,
+    "rate": 0.6491228070175439
+   },
+   "url": "https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/bangladesh?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "country": "Turkey",
+   "code": "TR",
+   "green_card_visa": "open",
+   "green_card_line_behind": "2 years, 4 months",
+   "visa_bulletin": "January 2027",
+   "nclex_center": true,
+   "english_test": "You need an English test for VisaScreen, because nurses who trained in Turkey are not exempt.",
+   "nclex_rn_first_time": {
+    "year": 2025,
+    "candidates": 112,
+    "passed": 46,
+    "rate": 0.4107142857142857
+   },
+   "url": "https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/turkey?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "country": "Cuba",
+   "code": "CU",
+   "green_card_visa": "suspended",
+   "green_card_line_behind": "2 years, 4 months",
+   "visa_bulletin": "January 2027",
+   "nclex_center": false,
+   "english_test": "You need an English test for VisaScreen, because nurses who trained in Cuba are not exempt.",
+   "nclex_rn_first_time": {
+    "year": 2025,
+    "candidates": 111,
+    "passed": 31,
+    "rate": 0.27927927927927926
+   },
+   "url": "https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/cuba?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "country": "Spain",
+   "code": "ES",
+   "green_card_visa": "open",
+   "green_card_line_behind": "2 years, 4 months",
+   "visa_bulletin": "January 2027",
+   "nclex_center": true,
+   "english_test": "You need an English test for VisaScreen, because nurses who trained in Spain are not exempt.",
+   "nclex_rn_first_time": {
+    "year": 2025,
+    "candidates": 108,
+    "passed": 84,
+    "rate": 0.7777777777777778
+   },
+   "url": "https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/spain?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "country": "Ukraine",
+   "code": "UA",
+   "green_card_visa": "open",
+   "green_card_line_behind": "2 years, 4 months",
+   "visa_bulletin": "January 2027",
+   "nclex_center": false,
+   "english_test": "You need an English test for VisaScreen, because nurses who trained in Ukraine are not exempt.",
+   "nclex_rn_first_time": {
+    "year": 2025,
+    "candidates": 102,
+    "passed": 41,
+    "rate": 0.4019607843137255
+   },
+   "url": "https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/ukraine?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "country": "Gambia",
+   "code": "GM",
+   "green_card_visa": "suspended",
+   "green_card_line_behind": "2 years, 4 months",
+   "visa_bulletin": "January 2027",
+   "nclex_center": false,
+   "english_test": "You need an English test for VisaScreen, because nurses who trained in the Gambia are not exempt.",
+   "nclex_rn_first_time": {
+    "year": 2025,
+    "candidates": 100,
+    "passed": 57,
+    "rate": 0.57
+   },
+   "url": "https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/gambia?utm_source=github&utm_medium=nurse-visa-list"
+  }
+ ]
+}
