@@ -7,7 +7,7 @@ description: "Green card visa for nationals of Iran: suspended. The line, the NC
 
 **US green card visas are suspended for nationals of Iran.** Since January 1, 2026 the US gives no green card visas to nationals of Iran who are outside the US (Presidential Proclamation 10998), even with a job offer. It does not cover you if you had a valid visa on that date, or if you travel on the passport of a country that is not on the list. The government can also make an exception for one person. No end date is set.
 
-Updated Dec 25, 2026. [The whole route from Iran, step by step](https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/iran?utm_source=github&utm_medium=nurse-visa-list).
+Updated Dec 26, 2026. [The whole route from Iran, step by step](https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/iran?utm_source=github&utm_medium=nurse-visa-list).
 
 ## The facts
 
@@ -26,6 +26,6 @@ Some of the links are from our partners. We might earn a commission if you click
 
 ## US nursing jobs whose posting offers a visa
 
-[24 are open today](../README.md#jobs-whose-posting-offers-a-visa), with the employer, the place and the pay.
+[19 are open today](../README.md#jobs-whose-posting-offers-a-visa), with the employer, the place and the pay.
 
 [All countries](../README.md#by-country)

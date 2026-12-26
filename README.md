@@ -2,7 +2,7 @@
 
 For nurses trained outside the United States: the US recruiters that sponsor you, the open nursing jobs whose own posting offers a visa, and what holds for your country today.
 
-**6 recruiters, 24 jobs with a visa for any nationality, 114 for Canadian and Mexican citizens, 35 countries. Updated Dec 25, 2026.**
+**6 recruiters, 19 jobs with a visa for any nationality, 113 for Canadian and Mexican citizens, 35 countries. Updated Dec 26, 2026.**
 
 - Few US nursing jobs say that they offer a visa. Most nurses from abroad come through a recruiter that files the green card petition (EB-3) for them.
 - MedPro International, Avant Healthcare Professionals, Elite365 International Nursing take you before you have passed the NCLEX.
@@ -86,13 +86,8 @@ Read every night from the employers' own job sites. A job is taken off when the 
 | Lurie Children's Hospital of Chicago | [Registered Nurse, Dermatology](https://nursingjobs.now/jobs/lurie-childrens/registered-nurse-dermatology?utm_source=github&utm_medium=nurse-visa-list) | Streeterville, IL | $36.00–$59.40/hr | Not named | Dec 1 |
 | BrightStar Care of Metro San Antonio | [Full-Time Home Health LVN $40.00](https://nursingjobs.now/jobs/brightstar-care-of-metro-san-antonio/full-time-home-health-lvn-40-00?utm_source=github&utm_medium=nurse-visa-list) | San Antonio, TX | $40/hr | H-1B, Green card | Nov 20 |
 | Lurie Children's Hospital of Chicago | [Registered Nurse (RN) PICU](https://nursingjobs.now/jobs/lurie-childrens/registered-nurse-rn-picu?utm_source=github&utm_medium=nurse-visa-list) | Streeterville, IL | $39.00–$64.35/hr | Not named | Nov 16 |
-| Methodist Le Bonheur Healthcare | [Registered Nurse (RN) / Methodist Stepdown Units / Varied Shifts Available](https://nursingjobs.now/jobs/methodist-le-bonheur-healthcare/registered-nurse-rn-methodist-stepdown-units-varied-shifts-available?utm_source=github&utm_medium=nurse-visa-list) | Memphis, TN |  | Not named | Nov 11 |
-| Methodist Le Bonheur Healthcare | [Registered Nurse (RN) / Cardiac/Medical Stepdown / Varied Shifts Available](https://nursingjobs.now/jobs/methodist-le-bonheur-healthcare/registered-nurse-rn-cardiac-medical-stepdown-varied-shifts-available?utm_source=github&utm_medium=nurse-visa-list) | Memphis, TN |  | Not named | Nov 11 |
-| Methodist Le Bonheur Healthcare | [RN / University / Neuro Med Surg / FT Night](https://nursingjobs.now/jobs/methodist-le-bonheur-healthcare/rn-university-neuro-med-surg-ft-night?utm_source=github&utm_medium=nurse-visa-list) | Memphis, TN |  | Not named | Nov 11 |
-| Methodist Le Bonheur Healthcare | [RN / Transplant ICU / University Hospital / FT / Nights](https://nursingjobs.now/jobs/methodist-le-bonheur-healthcare/rn-transplant-icu-university-hospital-ft-nights?utm_source=github&utm_medium=nurse-visa-list) | Memphis, TN |  | Not named | Nov 11 |
-| Lurie Children's Hospital of Chicago | [Registered Nurse - Cardiac Cath/EP Lab](https://nursingjobs.now/jobs/lurie-childrens/registered-nurse-cardiac-cath-ep-lab?utm_source=github&utm_medium=nurse-visa-list) | Streeterville, IL | $39.00–$64.35/hr | Not named | Nov 11 |
 
-Citizens of Canada and Mexico: [114 more jobs offer the TN visa](tn-visa-nurse-jobs.md).
+Citizens of Canada and Mexico: [113 more jobs offer the TN visa](tn-visa-nurse-jobs.md).
 
 ## By country
 

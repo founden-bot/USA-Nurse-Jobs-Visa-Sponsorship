@@ -7,7 +7,7 @@ description: "Green card visa for nationals of Turkey: open. The line, the NCLEX
 
 **The US gives green card visas to nationals of Turkey.** Nationals of Turkey are on neither of the two US lists that stopped immigrant visas in 2026: the 75-country pause, which a court has ended, and the suspension under Proclamation 10998.
 
-Updated Dec 25, 2026. [The whole route from Turkey, step by step](https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/turkey?utm_source=github&utm_medium=nurse-visa-list).
+Updated Dec 26, 2026. [The whole route from Turkey, step by step](https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/turkey?utm_source=github&utm_medium=nurse-visa-list).
 
 ## The facts
 
@@ -29,7 +29,7 @@ Some of the links are from our partners. We might earn a commission if you click
 
 ## US nursing jobs whose posting offers a visa
 
-[24 are open today](../README.md#jobs-whose-posting-offers-a-visa), with the employer, the place and the pay.
+[19 are open today](../README.md#jobs-whose-posting-offers-a-visa), with the employer, the place and the pay.
 
 ## Paid work you can do from Turkey
 

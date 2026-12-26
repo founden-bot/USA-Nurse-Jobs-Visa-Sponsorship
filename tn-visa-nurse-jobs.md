@@ -1,11 +1,11 @@
 ---
 title: "TN Visa Nurse Jobs in the USA"
-description: "114 open US nursing jobs that offer the TN visa, for citizens of Canada and Mexico. Updated every day."
+description: "113 open US nursing jobs that offer the TN visa, for citizens of Canada and Mexico. Updated every day."
 ---
 
 # TN Visa Nurse Jobs in the USA
 
-**114 open US nursing jobs whose posting offers the TN visa, at Mayo Clinic, DaVita. Updated Dec 25, 2026.**
+**113 open US nursing jobs whose posting offers the TN visa, at Mayo Clinic, DaVita. Updated Dec 26, 2026.**
 
 The TN visa is only for citizens of Canada and Mexico. Nurses from other countries need another visa: [the jobs that offer one](README.md#jobs-whose-posting-offers-a-visa).
 
@@ -99,7 +99,6 @@ For your country: [Canada](countries/canada.md), [Mexico](countries/mexico.md).
 | Mayo Clinic | [Registered Nurse - Neuro/Transplant ICU , Part-Time Days - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-neuro-transplant-icu-part-time-days-rn?utm_source=github&utm_medium=nurse-visa-list) | Jacksonville, FL |  | Dec 4 |
 | Mayo Clinic | [Registered Nurse - Neuro/Transplant ICU , Nights - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-neuro-transplant-icu-nights-rn?utm_source=github&utm_medium=nurse-visa-list) | Jacksonville, FL |  | Dec 4 |
 | Mayo Clinic | [Registered Nurse - Inpatient Resource Team - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-inpatient-resource-team-rn?utm_source=github&utm_medium=nurse-visa-list) | La Crosse, WI | $36.78/hr | Dec 4 |
-| Mayo Clinic | [Nurse Administrator, Acute and Emergency Psychiatry](https://nursingjobs.now/jobs/mayo-clinic/nurse-administrator-acute-and-emergency-psychiatry?utm_source=github&utm_medium=nurse-visa-list) | Rochester, MN | $154,315–$231,525/yr | Dec 4 |
 | Mayo Clinic | [Registered Nurse – Ei 35 Neonatal ICU - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-ei-35-neonatal-icu-rn?utm_source=github&utm_medium=nurse-visa-list) | Rochester, MN | $43.84–$66.84/hr | Dec 3 |
 | Mayo Clinic | [Registered Nurse - Inpatient Surgical, Nights - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-inpatient-surgical-nights-rn?utm_source=github&utm_medium=nurse-visa-list) | Jacksonville, FL |  | Dec 3 |
 | Mayo Clinic | [Registered Nurse - Ambulatory Float Pool - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-ambulatory-float-pool-rn?utm_source=github&utm_medium=nurse-visa-list) | Scottsdale, AZ |  | Dec 3 |
