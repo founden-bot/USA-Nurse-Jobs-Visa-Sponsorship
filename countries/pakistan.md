@@ -7,7 +7,7 @@ description: "Green card visa for nationals of Pakistan: open again. The line, t
 
 **The visa pause no longer applies to Pakistan.** The State Department paused immigrant visas for nationals of 75 countries, Pakistan among them, on January 21, 2026. A federal court struck that pause down on August 21, 2026, so it no longer blocks your visa. If a consulate refused yours only because of the pause, a judge has ordered a new decision by March 19, 2027. A new decision is not always a yes: of the first 7,499 cases decided again, 4,821 were approved.
 
-Updated Dec 26, 2026. [The whole route from Pakistan, step by step](https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/pakistan?utm_source=github&utm_medium=nurse-visa-list).
+Updated Dec 27, 2026. [The whole route from Pakistan, step by step](https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/pakistan?utm_source=github&utm_medium=nurse-visa-list).
 
 ## The facts
 
@@ -29,7 +29,7 @@ Some of the links are from our partners. We might earn a commission if you click
 
 ## US nursing jobs whose posting offers a visa
 
-[19 are open today](../README.md#jobs-whose-posting-offers-a-visa), with the employer, the place and the pay.
+[20 are open today](../README.md#jobs-whose-posting-offers-a-visa), with the employer, the place and the pay.
 
 ## Paid work you can do from Pakistan
 

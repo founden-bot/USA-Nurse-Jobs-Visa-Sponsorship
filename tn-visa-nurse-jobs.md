@@ -1,11 +1,11 @@
 ---
 title: "TN Visa Nurse Jobs in the USA"
-description: "113 open US nursing jobs that offer the TN visa, for citizens of Canada and Mexico. Updated every day."
+description: "111 open US nursing jobs that offer the TN visa, for citizens of Canada and Mexico. Updated every day."
 ---
 
 # TN Visa Nurse Jobs in the USA
 
-**113 open US nursing jobs whose posting offers the TN visa, at Mayo Clinic, DaVita. Updated Dec 26, 2026.**
+**111 open US nursing jobs whose posting offers the TN visa, at Mayo Clinic, DaVita. Updated Dec 27, 2026.**
 
 The TN visa is only for citizens of Canada and Mexico. Nurses from other countries need another visa: [the jobs that offer one](README.md#jobs-whose-posting-offers-a-visa).
 
@@ -124,5 +124,3 @@ For your country: [Canada](countries/canada.md), [Mexico](countries/mexico.md).
 | Mayo Clinic | [Registered Nurse - Inpatient Medical - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-inpatient-medical-rn?utm_source=github&utm_medium=nurse-visa-list) | Jacksonville, FL |  | Nov 13 |
 | Mayo Clinic | [Registered Nurse - Fountain Center - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-fountain-center-rn?utm_source=github&utm_medium=nurse-visa-list) | Albert Lea, MN | $40.09–$61.28/hr | Nov 13 |
 | Mayo Clinic | [Registered Nurse - Wound Ostomy Continence - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-wound-ostomy-continence-rn?utm_source=github&utm_medium=nurse-visa-list) | Jacksonville, FL |  | Nov 12 |
-| Mayo Clinic | [Registered Nurse - Pre/Post/Short Stay - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-pre-post-short-stay-rn?utm_source=github&utm_medium=nurse-visa-list) | Eau Claire, WI | $36.28/hr | Nov 11 |
-| Mayo Clinic | [Registered Nurse - Interventional Radiology - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-interventional-radiology-rn?utm_source=github&utm_medium=nurse-visa-list) | Phoenix, AZ |  | Nov 11 |

@@ -1,7 +1,7 @@
 {
  "source": "NursingJobs.Now (https://nursingjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "jobs": [
   {
    "employer": "Mayo Clinic",
@@ -1264,6 +1264,16 @@
    "url": "https://nursingjobs.now/jobs/lurie-childrens/registered-nurse-rn-picu?utm_source=github&utm_medium=nurse-visa-list"
   },
   {
+   "employer": "Autumn Care of Waynesville",
+   "title": "Registered Nurse (RN)",
+   "place": "Haywood County, NC and 4 more",
+   "pay": "$40.00–$42.00/hr",
+   "listed": "2026-11-15",
+   "only_canada_and_mexico": false,
+   "posting_says": "Green card: “International Opportunities for RNs We also offer the opportunity for Visa Sponsorship to qualified International Registered Nurses.”",
+   "url": "https://nursingjobs.now/jobs/autumn-care-of-waynesville/registered-nurse-rn?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
    "employer": "Mayo Clinic",
    "title": "Registered Nurse- Psychiatric Emergency Services and Complex Intervention Unit Blended - RN",
    "place": "Rochester, MN",
@@ -1302,26 +1312,6 @@
    "only_canada_and_mexico": true,
    "posting_says": "TN: “This role is eligible for TN sponsorship.”",
    "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-wound-ostomy-continence-rn?utm_source=github&utm_medium=nurse-visa-list"
-  },
-  {
-   "employer": "Mayo Clinic",
-   "title": "Registered Nurse - Pre/Post/Short Stay - RN",
-   "place": "Eau Claire, WI",
-   "pay": "$36.28/hr",
-   "listed": "2026-11-11",
-   "only_canada_and_mexico": true,
-   "posting_says": "TN: “This role is eligible for TN sponsorship.”",
-   "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-pre-post-short-stay-rn?utm_source=github&utm_medium=nurse-visa-list"
-  },
-  {
-   "employer": "Mayo Clinic",
-   "title": "Registered Nurse - Interventional Radiology - RN",
-   "place": "Phoenix, AZ",
-   "pay": null,
-   "listed": "2026-11-11",
-   "only_canada_and_mexico": true,
-   "posting_says": "TN: “This role is eligible for TN sponsorship.”",
-   "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-interventional-radiology-rn?utm_source=github&utm_medium=nurse-visa-list"
   }
  ]
 }
