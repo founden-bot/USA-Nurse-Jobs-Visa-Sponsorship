@@ -170,6 +170,12 @@ def main():
     home = f"https://{OWNER}.github.io/{REPO}/"
     written["data/pages.txt"] = "\n".join([home] + sorted(home + p[:-3] + ".html" for p in written if p.endswith(".md") and p != "README.md")) + "\n"
 
+    # A country the site no longer serves loses its page here too (28 Dec 2026: Iran and Cuba stayed up after the site dropped them).
+    pages = os.path.join(ROOT, "countries")
+    for name in os.listdir(pages) if os.path.isdir(pages) else []:
+        if name.endswith(".md") and f"countries/{name}" not in written:
+            os.remove(os.path.join(pages, name))
+
     for path, body in written.items():
         full = os.path.join(ROOT, path)
         os.makedirs(os.path.dirname(full), exist_ok=True)

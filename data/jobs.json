@@ -1,7 +1,7 @@
 {
  "source": "NursingJobs.Now (https://nursingjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "jobs": [
   {
    "employer": "Mayo Clinic",
@@ -12,6 +12,16 @@
    "only_canada_and_mexico": true,
    "posting_says": "TN: “This role is eligible for TN sponsorship.”",
    "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-general-surgery-trauma-rn?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "employer": "Saber Health Group",
+   "title": "Registered Nurse (RN)",
+   "place": "Clintwood, VA and 199 more",
+   "pay": null,
+   "listed": "2026-12-23",
+   "only_canada_and_mexico": false,
+   "posting_says": "Green card: “International Opportunities for RNs We also offer the opportunity for Visa Sponsorship to qualified International Registered Nurses.”",
+   "url": "https://nursingjobs.now/jobs/saber-health-group/registered-nurse-rn?utm_source=github&utm_medium=nurse-visa-list"
   },
   {
    "employer": "Mayo Clinic",
@@ -222,16 +232,6 @@
    "only_canada_and_mexico": true,
    "posting_says": "TN: “This role is eligible for TN sponsorship.”",
    "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-wound-ostomy-continence-ostomy-rn?utm_source=github&utm_medium=nurse-visa-list"
-  },
-  {
-   "employer": "Mayo Clinic",
-   "title": "Registered Nurse - Resource Pool - RN",
-   "place": "Austin, MN",
-   "pay": "$40.19–$61.18/hr",
-   "listed": "2026-12-21",
-   "only_canada_and_mexico": true,
-   "posting_says": "TN: “This role is eligible for TN sponsorship.”",
-   "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-resource-pool-rn?utm_source=github&utm_medium=nurse-visa-list"
   },
   {
    "employer": "Mayo Clinic",
@@ -1302,16 +1302,6 @@
    "only_canada_and_mexico": true,
    "posting_says": "TN: “This role is eligible for TN sponsorship.”",
    "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-fountain-center-rn?utm_source=github&utm_medium=nurse-visa-list"
-  },
-  {
-   "employer": "Mayo Clinic",
-   "title": "Registered Nurse - Wound Ostomy Continence - RN",
-   "place": "Jacksonville, FL",
-   "pay": null,
-   "listed": "2026-11-12",
-   "only_canada_and_mexico": true,
-   "posting_says": "TN: “This role is eligible for TN sponsorship.”",
-   "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-wound-ostomy-continence-rn?utm_source=github&utm_medium=nurse-visa-list"
   }
  ]
 }

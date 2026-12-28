@@ -2,11 +2,11 @@
 
 For nurses trained outside the United States: the US recruiters that sponsor you, the open nursing jobs whose own posting offers a visa, and what holds for your country today.
 
-**6 recruiters, 20 jobs with a visa for any nationality, 111 for Canadian and Mexican citizens, 35 countries. Updated Dec 27, 2026.**
+**6 recruiters, 21 jobs with a visa for any nationality, 109 for Canadian and Mexican citizens, 33 countries. Updated Dec 28, 2026.**
 
 - Few US nursing jobs say that they offer a visa. Most nurses from abroad come through a recruiter that files the green card petition (EB-3) for them.
 - MedPro International, Avant Healthcare Professionals, Elite365 International Nursing take you before you have passed the NCLEX.
-- US green card visas are suspended for nationals of 7 of the 35 countries here: [Nigeria](countries/nigeria.md), [Haiti](countries/haiti.md), [Iran](countries/iran.md), [Zambia](countries/zambia.md), [Zimbabwe](countries/zimbabwe.md), [Cuba](countries/cuba.md), [Gambia](countries/gambia.md).
+- US green card visas are suspended for nationals of 5 of the 33 countries here: [Nigeria](countries/nigeria.md), [Haiti](countries/haiti.md), [Zambia](countries/zambia.md), [Zimbabwe](countries/zimbabwe.md), [Gambia](countries/gambia.md).
 - No honest employer asks you to pay for a job.
 
 [Recruiters](#us-recruiters-that-sponsor-nurses) · [Jobs](#jobs-whose-posting-offers-a-visa) · [Your country](#by-country) · [Work from home](#paid-work-from-home) · [Guides](#guides)
@@ -67,6 +67,7 @@ Read every night from the employers' own job sites. A job is taken off when the 
 
 | Employer | Job | Where | Pay in the posting | Visa it names | Listed |
 |---|---|---|---|---|---|
+| Saber Health Group | [Registered Nurse (RN)](https://nursingjobs.now/jobs/saber-health-group/registered-nurse-rn?utm_source=github&utm_medium=nurse-visa-list) | Clintwood, VA and 199 more |  | Green card | Dec 23 |
 | Lurie Children's Hospital of Chicago | [RN I, Ambulatory Infusion Center, Schaumburg](https://nursingjobs.now/jobs/lurie-childrens/rn-i-ambulatory-infusion-center-schaumburg?utm_source=github&utm_medium=nurse-visa-list) | Schaumburg, IL | $39.00–$64.35/hr | Not named | Dec 23 |
 | Lurie Children's Hospital of Chicago | [Registered Nurse (RN) Resource/Float](https://nursingjobs.now/jobs/lurie-childrens/registered-nurse-rn-resource-float?utm_source=github&utm_medium=nurse-visa-list) | Streeterville, IL | $39.00–$64.35/hr | Not named | Dec 21 |
 | BrightStar Care of Metro San Antonio | [Home Health Registered Nurse - $50- 115 (FULL TIME)](https://nursingjobs.now/jobs/brightstar-care-of-metro-san-antonio/home-health-registered-nurse-50-115-full-time?utm_source=github&utm_medium=nurse-visa-list) | San Antonio, TX | $50–$115/hr | H-1B, Green card | Dec 21 |
@@ -88,7 +89,7 @@ Read every night from the employers' own job sites. A job is taken off when the 
 | Lurie Children's Hospital of Chicago | [Registered Nurse (RN) PICU](https://nursingjobs.now/jobs/lurie-childrens/registered-nurse-rn-picu?utm_source=github&utm_medium=nurse-visa-list) | Streeterville, IL | $39.00–$64.35/hr | Not named | Nov 16 |
 | Autumn Care of Waynesville | [Registered Nurse (RN)](https://nursingjobs.now/jobs/autumn-care-of-waynesville/registered-nurse-rn?utm_source=github&utm_medium=nurse-visa-list) | Haywood County, NC and 4 more | $40.00–$42.00/hr | Green card | Nov 15 |
 
-Citizens of Canada and Mexico: [111 more jobs offer the TN visa](tn-visa-nurse-jobs.md).
+Citizens of Canada and Mexico: [109 more jobs offer the TN visa](tn-visa-nurse-jobs.md).
 
 ## By country
 
@@ -111,7 +112,6 @@ The green card line is the one of the US visa bulletin for January 2027: how far
 | [China](countries/china.md) | Open | 3 years, 6 months | No | 47% of 451 |
 | [Thailand](countries/thailand.md) | Open again | 2 years, 4 months | No | 36% of 363 |
 | [Taiwan](countries/taiwan.md) | Open | 2 years, 4 months | Yes | 62% of 360 |
-| [Iran](countries/iran.md) | Suspended | 2 years, 4 months | No | 71% of 357 |
 | [Zambia](countries/zambia.md) | Suspended | 2 years, 4 months | No | 49% of 307 |
 | [Zimbabwe](countries/zimbabwe.md) | Suspended | 2 years, 4 months | No | 48% of 297 |
 | [Cameroon](countries/cameroon.md) | Open again | 2 years, 4 months | No | 26% of 296 |
@@ -127,7 +127,6 @@ The green card line is the one of the US visa bulletin for January 2027: how far
 | [Australia](countries/australia.md) | Open | 2 years, 4 months | Yes | 52% of 116 |
 | [Bangladesh](countries/bangladesh.md) | Open again | 2 years, 4 months | No | 65% of 114 |
 | [Turkey](countries/turkey.md) | Open | 2 years, 4 months | Yes | 41% of 112 |
-| [Cuba](countries/cuba.md) | Suspended | 2 years, 4 months | No | 28% of 111 |
 | [Spain](countries/spain.md) | Open | 2 years, 4 months | Yes | 78% of 108 |
 | [Ukraine](countries/ukraine.md) | Open | 2 years, 4 months | No | 40% of 102 |
 | [Gambia](countries/gambia.md) | Suspended | 2 years, 4 months | No | 57% of 100 |

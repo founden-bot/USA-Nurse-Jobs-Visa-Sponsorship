@@ -73,6 +73,7 @@ LISTS = {
                   "and which start date the posting is for.",
         "guides": [
             ("Nurse residency programs, hospital by hospital", "/nurse-residency-programs"),
+            ("Compare 2027 new-grad sign-on bonuses & hospital clawbacks", "/sign-on-bonus-comparison?track=new-grad-rn"),
             ("New grad jobs that take an associate degree (ADN)", "/adn-new-grad-nurse-jobs"),
             ("Nurse interview questions, with answers", "/nurse-interview-questions"),
             ("Free NCLEX-RN practice questions with sourced answers", "/nclex-practice-questions"),

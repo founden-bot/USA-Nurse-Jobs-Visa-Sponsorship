@@ -7,7 +7,7 @@ description: "Green card visa for nationals of South Korea: open. The line, the 
 
 **The US gives green card visas to nationals of South Korea.** Nationals of South Korea are on neither of the two US lists that stopped immigrant visas in 2026: the 75-country pause, which a court has ended, and the suspension under Proclamation 10998.
 
-Updated Dec 27, 2026. [The whole route from South Korea, step by step](https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/south-korea?utm_source=github&utm_medium=nurse-visa-list).
+Updated Dec 28, 2026. [The whole route from South Korea, step by step](https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/south-korea?utm_source=github&utm_medium=nurse-visa-list).
 
 ## The facts
 
@@ -29,6 +29,6 @@ Some of the links are from our partners. We might earn a commission if you click
 
 ## US nursing jobs whose posting offers a visa
 
-[20 are open today](../README.md#jobs-whose-posting-offers-a-visa), with the employer, the place and the pay.
+[21 are open today](../README.md#jobs-whose-posting-offers-a-visa), with the employer, the place and the pay.
 
 [All countries](../README.md#by-country)

@@ -1,11 +1,11 @@
 ---
 title: "TN Visa Nurse Jobs in the USA"
-description: "111 open US nursing jobs that offer the TN visa, for citizens of Canada and Mexico. Updated every day."
+description: "109 open US nursing jobs that offer the TN visa, for citizens of Canada and Mexico. Updated every day."
 ---
 
 # TN Visa Nurse Jobs in the USA
 
-**111 open US nursing jobs whose posting offers the TN visa, at Mayo Clinic, DaVita. Updated Dec 27, 2026.**
+**109 open US nursing jobs whose posting offers the TN visa, at Mayo Clinic, DaVita. Updated Dec 28, 2026.**
 
 The TN visa is only for citizens of Canada and Mexico. Nurses from other countries need another visa: [the jobs that offer one](README.md#jobs-whose-posting-offers-a-visa).
 
@@ -34,7 +34,6 @@ For your country: [Canada](countries/canada.md), [Mexico](countries/mexico.md).
 | Mayo Clinic | [Registered Nurse Team Lead - Inpatient Medical - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-team-lead-inpatient-medical-rn?utm_source=github&utm_medium=nurse-visa-list) | Jacksonville, FL |  | Dec 21 |
 | Mayo Clinic | [Registered Nurse -Ambulatory- Breast and Melanoma Surgical Oncology - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-ambulatory-breast-and-melanoma-surgical-oncology-rn?utm_source=github&utm_medium=nurse-visa-list) | Rochester, MN | $35.84–$58.84/hr | Dec 21 |
 | Mayo Clinic | [Registered Nurse - Wound Ostomy Continence-Ostomy - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-wound-ostomy-continence-ostomy-rn?utm_source=github&utm_medium=nurse-visa-list) | Rochester, MN | $42.31–$63.50/hr | Dec 21 |
-| Mayo Clinic | [Registered Nurse - Resource Pool - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-resource-pool-rn?utm_source=github&utm_medium=nurse-visa-list) | Austin, MN | $40.19–$61.18/hr | Dec 21 |
 | Mayo Clinic | [Registered Nurse - General/Plastic Surgery - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-general-plastic-surgery-rn?utm_source=github&utm_medium=nurse-visa-list) | Rochester, MN | $43.84–$66.84/hr | Dec 21 |
 | Mayo Clinic | [Registered Nurse - General Med/Surg - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-general-med-surg-rn?utm_source=github&utm_medium=nurse-visa-list) | Mankato, MN | $43.84–$66.84/hr | Dec 21 |
 | Mayo Clinic | [Registered Nurse - Cath Lab Prep and Recovery - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-cath-lab-prep-and-recovery-rn?utm_source=github&utm_medium=nurse-visa-list) | Jacksonville, FL |  | Dec 21 |
@@ -123,4 +122,3 @@ For your country: [Canada](countries/canada.md), [Mexico](countries/mexico.md).
 | Mayo Clinic | [Registered Nurse- Psychiatric Emergency Services and Complex Intervention Unit Blended - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-psychiatric-emergency-services-and-complex-intervention-unit-blended-rn?utm_source=github&utm_medium=nurse-visa-list) | Rochester, MN | $43.84–$66.84/hr | Nov 13 |
 | Mayo Clinic | [Registered Nurse - Inpatient Medical - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-inpatient-medical-rn?utm_source=github&utm_medium=nurse-visa-list) | Jacksonville, FL |  | Nov 13 |
 | Mayo Clinic | [Registered Nurse - Fountain Center - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-fountain-center-rn?utm_source=github&utm_medium=nurse-visa-list) | Albert Lea, MN | $40.09–$61.28/hr | Nov 13 |
-| Mayo Clinic | [Registered Nurse - Wound Ostomy Continence - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-wound-ostomy-continence-rn?utm_source=github&utm_medium=nurse-visa-list) | Jacksonville, FL |  | Nov 12 |

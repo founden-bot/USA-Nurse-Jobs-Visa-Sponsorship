@@ -1,7 +1,7 @@
 {
  "source": "NursingJobs.Now (https://nursingjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "countries": [
   {
    "country": "Philippines",
@@ -244,22 +244,6 @@
    "url": "https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/taiwan?utm_source=github&utm_medium=nurse-visa-list"
   },
   {
-   "country": "Iran",
-   "code": "IR",
-   "green_card_visa": "suspended",
-   "green_card_line_behind": "2 years, 4 months",
-   "visa_bulletin": "January 2027",
-   "nclex_center": false,
-   "english_test": "You need an English test for VisaScreen, because nurses who trained in Iran are not exempt.",
-   "nclex_rn_first_time": {
-    "year": 2025,
-    "candidates": 357,
-    "passed": 252,
-    "rate": 0.7058823529411765
-   },
-   "url": "https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/iran?utm_source=github&utm_medium=nurse-visa-list"
-  },
-  {
    "country": "Zambia",
    "code": "ZM",
    "green_card_visa": "suspended",
@@ -498,22 +482,6 @@
     "rate": 0.4107142857142857
    },
    "url": "https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/turkey?utm_source=github&utm_medium=nurse-visa-list"
-  },
-  {
-   "country": "Cuba",
-   "code": "CU",
-   "green_card_visa": "suspended",
-   "green_card_line_behind": "2 years, 4 months",
-   "visa_bulletin": "January 2027",
-   "nclex_center": false,
-   "english_test": "You need an English test for VisaScreen, because nurses who trained in Cuba are not exempt.",
-   "nclex_rn_first_time": {
-    "year": 2025,
-    "candidates": 111,
-    "passed": 31,
-    "rate": 0.27927927927927926
-   },
-   "url": "https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/cuba?utm_source=github&utm_medium=nurse-visa-list"
   },
   {
    "country": "Spain",
