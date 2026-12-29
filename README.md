@@ -2,7 +2,7 @@
 
 For nurses trained outside the United States: the US recruiters that sponsor you, the open nursing jobs whose own posting offers a visa, and what holds for your country today.
 
-**6 recruiters, 21 jobs with a visa for any nationality, 109 for Canadian and Mexican citizens, 33 countries. Updated Dec 28, 2026.**
+**6 recruiters, 21 jobs with a visa for any nationality, 105 for Canadian and Mexican citizens, 33 countries. Updated Dec 29, 2026.**
 
 - Few US nursing jobs say that they offer a visa. Most nurses from abroad come through a recruiter that files the green card petition (EB-3) for them.
 - MedPro International, Avant Healthcare Professionals, Elite365 International Nursing take you before you have passed the NCLEX.
@@ -67,7 +67,7 @@ Read every night from the employers' own job sites. A job is taken off when the 
 
 | Employer | Job | Where | Pay in the posting | Visa it names | Listed |
 |---|---|---|---|---|---|
-| Saber Health Group | [Registered Nurse (RN)](https://nursingjobs.now/jobs/saber-health-group/registered-nurse-rn?utm_source=github&utm_medium=nurse-visa-list) | Clintwood, VA and 199 more |  | Green card | Dec 23 |
+| Saber Health Group | [Registered Nurse (RN)](https://nursingjobs.now/jobs/saber-health-group/registered-nurse-rn?utm_source=github&utm_medium=nurse-visa-list) | Kingsport, TN and 199 more |  | Green card | Dec 23 |
 | Lurie Children's Hospital of Chicago | [RN I, Ambulatory Infusion Center, Schaumburg](https://nursingjobs.now/jobs/lurie-childrens/rn-i-ambulatory-infusion-center-schaumburg?utm_source=github&utm_medium=nurse-visa-list) | Schaumburg, IL | $39.00–$64.35/hr | Not named | Dec 23 |
 | Lurie Children's Hospital of Chicago | [Registered Nurse (RN) Resource/Float](https://nursingjobs.now/jobs/lurie-childrens/registered-nurse-rn-resource-float?utm_source=github&utm_medium=nurse-visa-list) | Streeterville, IL | $39.00–$64.35/hr | Not named | Dec 21 |
 | BrightStar Care of Metro San Antonio | [Home Health Registered Nurse - $50- 115 (FULL TIME)](https://nursingjobs.now/jobs/brightstar-care-of-metro-san-antonio/home-health-registered-nurse-50-115-full-time?utm_source=github&utm_medium=nurse-visa-list) | San Antonio, TX | $50–$115/hr | H-1B, Green card | Dec 21 |
@@ -89,7 +89,7 @@ Read every night from the employers' own job sites. A job is taken off when the 
 | Lurie Children's Hospital of Chicago | [Registered Nurse (RN) PICU](https://nursingjobs.now/jobs/lurie-childrens/registered-nurse-rn-picu?utm_source=github&utm_medium=nurse-visa-list) | Streeterville, IL | $39.00–$64.35/hr | Not named | Nov 16 |
 | Autumn Care of Waynesville | [Registered Nurse (RN)](https://nursingjobs.now/jobs/autumn-care-of-waynesville/registered-nurse-rn?utm_source=github&utm_medium=nurse-visa-list) | Haywood County, NC and 4 more | $40.00–$42.00/hr | Green card | Nov 15 |
 
-Citizens of Canada and Mexico: [109 more jobs offer the TN visa](tn-visa-nurse-jobs.md).
+Citizens of Canada and Mexico: [105 more jobs offer the TN visa](tn-visa-nurse-jobs.md).
 
 ## By country
 

@@ -7,7 +7,7 @@ description: "Green card visa for nationals of Canada: open. The line, the NCLEX
 
 **The US gives green card visas to nationals of Canada.** Nationals of Canada are on neither of the two US lists that stopped immigrant visas in 2026: the 75-country pause, which a court has ended, and the suspension under Proclamation 10998.
 
-Updated Dec 28, 2026. [The whole route from Canada, step by step](https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/canada?utm_source=github&utm_medium=nurse-visa-list).
+Updated Dec 29, 2026. [The whole route from Canada, step by step](https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/canada?utm_source=github&utm_medium=nurse-visa-list).
 
 ## The facts
 
@@ -36,7 +36,7 @@ Some of the links are from our partners. We might earn a commission if you click
 
 ## Jobs for citizens of Canada
 
-The TN visa has no line and is only for citizens of Canada and Mexico. [109 open nursing jobs offer it](../tn-visa-nurse-jobs.md).
+The TN visa has no line and is only for citizens of Canada and Mexico. [105 open nursing jobs offer it](../tn-visa-nurse-jobs.md).
 
 ## US nursing jobs whose posting offers a visa
 
