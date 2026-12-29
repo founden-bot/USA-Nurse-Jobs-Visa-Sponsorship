@@ -37,7 +37,7 @@ def visas(note):
 
 
 def rows(jobs, visa=True):
-    out = [f"| Employer | Job | Where | Pay in the posting |{' Visa it names |' if visa else ''} Listed |", f"|---|---|---|---|{'---|' if visa else ''}---|"]
+    out = [f"| Employer | Job | Where | Pay in the posting |{' Visa it names |' if visa else ''} Listed on |", f"|---|---|---|---|{'---|' if visa else ''}---|"]
     for j in jobs:
         out.append(f"| {text(j['employer'])} | [{text(j['title'])}]({link(j['url'])}) | {text(j['place'])} | {text(j['pay'])} |{' ' + visas(j['note']) + ' |' if visa else ''} {day(j['listed'])} |")
     return out

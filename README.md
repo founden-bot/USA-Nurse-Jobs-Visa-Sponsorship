@@ -65,7 +65,7 @@ Some of the links are from our partners. We might earn a commission if you click
 
 Read every night from the employers' own job sites. A job is taken off when the employer closes it. [The same jobs with filters](https://nursingjobs.now/healthcare-jobs-with-visa-sponsorship/nurses?utm_source=github&utm_medium=nurse-visa-list).
 
-| Employer | Job | Where | Pay in the posting | Visa it names | Listed |
+| Employer | Job | Where | Pay in the posting | Visa it names | Listed on |
 |---|---|---|---|---|---|
 | Saber Health Group | [Registered Nurse (RN)](https://nursingjobs.now/jobs/saber-health-group/registered-nurse-rn?utm_source=github&utm_medium=nurse-visa-list) | Kingsport, TN and 199 more |  | Green card | Dec 23 |
 | Lurie Children's Hospital of Chicago | [RN I, Ambulatory Infusion Center, Schaumburg](https://nursingjobs.now/jobs/lurie-childrens/rn-i-ambulatory-infusion-center-schaumburg?utm_source=github&utm_medium=nurse-visa-list) | Schaumburg, IL | $39.00–$64.35/hr | Not named | Dec 23 |

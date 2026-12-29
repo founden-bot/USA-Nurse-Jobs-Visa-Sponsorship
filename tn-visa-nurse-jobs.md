@@ -11,7 +11,7 @@ The TN visa is only for citizens of Canada and Mexico. Nurses from other countri
 
 For your country: [Canada](countries/canada.md), [Mexico](countries/mexico.md).
 
-| Employer | Job | Where | Pay in the posting | Listed |
+| Employer | Job | Where | Pay in the posting | Listed on |
 |---|---|---|---|---|
 | Mayo Clinic | [Registered Nurse - Pain Procedural - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-pain-procedural-rn?utm_source=github&utm_medium=nurse-visa-list) | Eau Claire, WI | $33.93/hr | Dec 28 |
 | Mayo Clinic | [Registered Nurse - Medical ICU - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-medical-icu-rn?utm_source=github&utm_medium=nurse-visa-list) | Rochester, MN | $43.84–$66.84/hr | Dec 28 |
