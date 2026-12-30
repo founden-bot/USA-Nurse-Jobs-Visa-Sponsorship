@@ -1,8 +1,118 @@
 {
  "source": "NursingJobs.Now (https://nursingjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "jobs": [
+  {
+   "employer": "Mayo Clinic",
+   "title": "Registered Nurse - Vascular Access Team, PRN - RN",
+   "place": "Jacksonville, FL",
+   "pay": null,
+   "listed": "2026-12-29",
+   "only_canada_and_mexico": true,
+   "posting_says": "TN: “This role is eligible for TN sponsorship.”",
+   "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-vascular-access-team-prn-rn?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "employer": "Mayo Clinic",
+   "title": "Registered Nurse - Progressive Care Unit, Part-Time - RN",
+   "place": "Jacksonville, FL",
+   "pay": null,
+   "listed": "2026-12-29",
+   "only_canada_and_mexico": true,
+   "posting_says": "TN: “This role is eligible for TN sponsorship.”",
+   "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-progressive-care-unit-part-time-rn?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "employer": "Mayo Clinic",
+   "title": "Registered Nurse - Progressive Care Unit, PRN - RN",
+   "place": "Jacksonville, FL",
+   "pay": null,
+   "listed": "2026-12-29",
+   "only_canada_and_mexico": true,
+   "posting_says": "TN: “This role is eligible for TN sponsorship.”",
+   "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-progressive-care-unit-prn-rn?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "employer": "Mayo Clinic",
+   "title": "Registered Nurse - Inpatient Medical, Nights - RN",
+   "place": "Jacksonville, FL",
+   "pay": null,
+   "listed": "2026-12-29",
+   "only_canada_and_mexico": true,
+   "posting_says": "TN: “This role is eligible for TN sponsorship.”",
+   "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-inpatient-medical-nights-rn?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "employer": "Mayo Clinic",
+   "title": "Registered Nurse - Infusion Therapy Center- RN",
+   "place": "Rochester, MN",
+   "pay": "$39.64–$62.64/hr",
+   "listed": "2026-12-29",
+   "only_canada_and_mexico": true,
+   "posting_says": "TN: “This role is eligible for TN sponsorship.”",
+   "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-infusion-therapy-center-rn?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "employer": "Mayo Clinic",
+   "title": "Registered Nurse - GI/Pulmonary Endoscopy, Part-Time - RN",
+   "place": "Jacksonville, FL",
+   "pay": null,
+   "listed": "2026-12-29",
+   "only_canada_and_mexico": true,
+   "posting_says": "TN: “This role is eligible for TN sponsorship.”",
+   "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-gi-pulmonary-endoscopy-part-time-rn?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "employer": "Mayo Clinic",
+   "title": "Registered Nurse - Emergency Department, Swing - RN",
+   "place": "Jacksonville, FL",
+   "pay": null,
+   "listed": "2026-12-29",
+   "only_canada_and_mexico": true,
+   "posting_says": "TN: “This role is eligible for TN sponsorship.”",
+   "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-emergency-department-swing-rn?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "employer": "Mayo Clinic",
+   "title": "Registered Nurse - Division of Public Health, Infectious Diseases, and Occupational Medicine (PHIDOM) - RN",
+   "place": "Rochester, MN",
+   "pay": "$35.84–$58.84/hr",
+   "listed": "2026-12-29",
+   "only_canada_and_mexico": true,
+   "posting_says": "TN: “This role is eligible for TN sponsorship.”",
+   "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-division-of-public-health-infectious-diseases-and-occupational-medicine?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "employer": "Mayo Clinic",
+   "title": "Registered Nurse - Cath Lab - RN",
+   "place": "Jacksonville, FL",
+   "pay": null,
+   "listed": "2026-12-29",
+   "only_canada_and_mexico": true,
+   "posting_says": "TN: “This role is eligible for TN sponsorship.”",
+   "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-cath-lab-rn?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "employer": "Mayo Clinic",
+   "title": "Registered Nurse - Campus Emergency Response Team - RN",
+   "place": "Jacksonville, FL",
+   "pay": null,
+   "listed": "2026-12-29",
+   "only_canada_and_mexico": true,
+   "posting_says": "TN: “This role is eligible for TN sponsorship.”",
+   "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-campus-emergency-response-team-rn?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "employer": "Mayo Clinic",
+   "title": "Registered Nurse - CV Prep/Recovery, PRN - RN",
+   "place": "Jacksonville, FL",
+   "pay": null,
+   "listed": "2026-12-29",
+   "only_canada_and_mexico": true,
+   "posting_says": "TN: “This role is eligible for TN sponsorship.”",
+   "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-cv-prep-recovery-prn-rn?utm_source=github&utm_medium=nurse-visa-list"
+  },
   {
    "employer": "Mayo Clinic",
    "title": "Registered Nurse - Pain Procedural - RN",
@@ -25,16 +135,6 @@
   },
   {
    "employer": "Mayo Clinic",
-   "title": "Registered Nurse - Emergency Department - RN",
-   "place": "La Crosse, WI and 3 more",
-   "pay": "$36.78/hr",
-   "listed": "2026-12-28",
-   "only_canada_and_mexico": true,
-   "posting_says": "TN: “This role is eligible for TN sponsorship.”",
-   "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-emergency-department-rn?utm_source=github&utm_medium=nurse-visa-list"
-  },
-  {
-   "employer": "Mayo Clinic",
    "title": "Registered Nurse - Adult Medical Specialties and Pediatrics - RN",
    "place": "La Crosse, WI",
    "pay": "$36.78/hr",
@@ -45,13 +145,13 @@
   },
   {
    "employer": "Mayo Clinic",
-   "title": "Nursing Supervisor - Pain Procedural - RN",
+   "title": "Nursing Supervisor - Cath Lab, Interventional Radiology, Pain Procedures, and Endoscopy - RN",
    "place": "Eau Claire, WI",
    "pay": "$99,070–$148,616/yr",
    "listed": "2026-12-28",
    "only_canada_and_mexico": true,
    "posting_says": "TN: “This role is eligible for TN sponsorship.”",
-   "url": "https://nursingjobs.now/jobs/mayo-clinic/nursing-supervisor-pain-procedural-rn?utm_source=github&utm_medium=nurse-visa-list"
+   "url": "https://nursingjobs.now/jobs/mayo-clinic/nursing-supervisor-cath-lab-interventional-radiology-pain-procedures-and-endoscopy-rn?utm_source=github&utm_medium=nurse-visa-list"
   },
   {
    "employer": "Mayo Clinic",
@@ -85,6 +185,16 @@
   },
   {
    "employer": "Mayo Clinic",
+   "title": "Registered Nurse - Medical Surgical - RN",
+   "place": "Austin, MN and 4 more",
+   "pay": "$36.78–$61.18/hr",
+   "listed": "2026-12-23",
+   "only_canada_and_mexico": true,
+   "posting_says": "TN: “This role is eligible for TN sponsorship.”",
+   "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-medical-surgical-rn?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "employer": "Mayo Clinic",
    "title": "Registered Nurse - Med/Surg Neuro/ENT, Nights - RN Part Time",
    "place": "Phoenix, AZ",
    "pay": null,
@@ -112,6 +222,16 @@
    "only_canada_and_mexico": true,
    "posting_says": "TN: “This role is eligible for TN sponsorship.”",
    "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-inpatient-surgical-rn?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "employer": "Mayo Clinic",
+   "title": "Registered Nurse - Emergency Department - RN",
+   "place": "Austin, MN and 5 more",
+   "pay": null,
+   "listed": "2026-12-23",
+   "only_canada_and_mexico": true,
+   "posting_says": "TN: “This role is eligible for TN sponsorship.”",
+   "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-emergency-department-rn?utm_source=github&utm_medium=nurse-visa-list"
   },
   {
    "employer": "Mayo Clinic",
@@ -155,6 +275,16 @@
   },
   {
    "employer": "Mayo Clinic",
+   "title": "Registered Nurse - Resource Pool - RN",
+   "place": "Austin, MN",
+   "pay": "$40.19–$61.18/hr",
+   "listed": "2026-12-22",
+   "only_canada_and_mexico": true,
+   "posting_says": "TN: “This role is eligible for TN sponsorship.”",
+   "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-resource-pool-rn?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "employer": "Mayo Clinic",
    "title": "Registered Nurse - Med/Surg - RN",
    "place": "Cannon Falls, MN and 3 more",
    "pay": "$36.78–$66.84/hr",
@@ -187,7 +317,7 @@
    "employer": "Mayo Clinic",
    "title": "Registered Nurse - Cardiac Catheterization Laboratory - RN",
    "place": "Rochester, MN",
-   "pay": "$42.44–$66.84/hr",
+   "pay": "$42.44–$65.44/hr",
    "listed": "2026-12-22",
    "only_canada_and_mexico": true,
    "posting_says": "TN: “This role is eligible for TN sponsorship.”",
@@ -285,16 +415,6 @@
   },
   {
    "employer": "Mayo Clinic",
-   "title": "Registered Nurse - Campus Emergency Response Team - RN",
-   "place": "Jacksonville, FL",
-   "pay": null,
-   "listed": "2026-12-20",
-   "only_canada_and_mexico": true,
-   "posting_says": "TN: “This role is eligible for TN sponsorship.”",
-   "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-campus-emergency-response-team-rn?utm_source=github&utm_medium=nurse-visa-list"
-  },
-  {
-   "employer": "Mayo Clinic",
    "title": "Registered Nurse - Pre-Op/PACU - RN",
    "place": "Jacksonville, FL",
    "pay": null,
@@ -332,16 +452,6 @@
    "only_canada_and_mexico": true,
    "posting_says": "TN: “Together, we’ll identify a work area that provides an excellent foundation for your nursing career This role is eligible for TN sponsorship.”",
    "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-outpatient-dialysis-rn?utm_source=github&utm_medium=nurse-visa-list"
-  },
-  {
-   "employer": "Mayo Clinic",
-   "title": "Registered Nurse - Operating Room - RN",
-   "place": "Eau Claire, WI",
-   "pay": "$36.28/hr",
-   "listed": "2026-12-18",
-   "only_canada_and_mexico": true,
-   "posting_says": "TN: “This role is eligible for TN sponsorship.”",
-   "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-operating-room-rn?utm_source=github&utm_medium=nurse-visa-list"
   },
   {
    "employer": "Mayo Clinic",
@@ -385,16 +495,6 @@
   },
   {
    "employer": "Mayo Clinic",
-   "title": "Registered Nurse – Medical Telemetry/Progressive Care - RN",
-   "place": "Eau Claire, WI",
-   "pay": "$36.78/hr",
-   "listed": "2026-12-17",
-   "only_canada_and_mexico": true,
-   "posting_says": "TN: “This role is eligible for TN sponsorship.”",
-   "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-medical-telemetry-progressive-care-rn?utm_source=github&utm_medium=nurse-visa-list"
-  },
-  {
-   "employer": "Mayo Clinic",
    "title": "Registered Nurse – Gonda 15 Pre/Post - RN",
    "place": "Rochester, MN",
    "pay": "$39.64–$62.64/hr",
@@ -402,16 +502,6 @@
    "only_canada_and_mexico": true,
    "posting_says": "TN: “This role is eligible for TN sponsorship.”",
    "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-gonda-15-pre-post-rn?utm_source=github&utm_medium=nurse-visa-list"
-  },
-  {
-   "employer": "Mayo Clinic",
-   "title": "Registered Nurse - Medical/Surgical - RN",
-   "place": "La Crosse, WI and 4 more",
-   "pay": "$36.78–$61.18/hr",
-   "listed": "2026-12-17",
-   "only_canada_and_mexico": true,
-   "posting_says": "TN: “This role is eligible for TN sponsorship.”",
-   "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-medical-surgical-rn?utm_source=github&utm_medium=nurse-visa-list"
   },
   {
    "employer": "Mayo Clinic",
@@ -425,16 +515,6 @@
   },
   {
    "employer": "Mayo Clinic",
-   "title": "Registered Nurse - GI/Pulmonary Endoscopy, Part-Time - RN",
-   "place": "Jacksonville, FL",
-   "pay": null,
-   "listed": "2026-12-17",
-   "only_canada_and_mexico": true,
-   "posting_says": "TN: “This role is eligible for TN sponsorship.”",
-   "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-gi-pulmonary-endoscopy-part-time-rn?utm_source=github&utm_medium=nurse-visa-list"
-  },
-  {
-   "employer": "Mayo Clinic",
    "title": "Registered Nurse - Family Birth Center - RN",
    "place": "La Crosse, WI",
    "pay": "$36.78/hr",
@@ -442,16 +522,6 @@
    "only_canada_and_mexico": true,
    "posting_says": "TN: “This role is eligible for TN sponsorship.”",
    "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-family-birth-center-rn?utm_source=github&utm_medium=nurse-visa-list"
-  },
-  {
-   "employer": "Mayo Clinic",
-   "title": "Registered Nurse - Emergency Department, Swing - RN",
-   "place": "Jacksonville, FL",
-   "pay": null,
-   "listed": "2026-12-17",
-   "only_canada_and_mexico": true,
-   "posting_says": "TN: “This role is eligible for TN sponsorship.”",
-   "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-emergency-department-swing-rn?utm_source=github&utm_medium=nurse-visa-list"
   },
   {
    "employer": "Mayo Clinic",
@@ -492,16 +562,6 @@
    "only_canada_and_mexico": true,
    "posting_says": "TN: “This role is eligible for TN sponsorship.”",
    "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-outpatient-medical-oncology-gi-float-rn?utm_source=github&utm_medium=nurse-visa-list"
-  },
-  {
-   "employer": "Mayo Clinic",
-   "title": "Registered Nurse Team Lead - Family Medicine St. Augustine - RN",
-   "place": "St. Augustine, FL",
-   "pay": null,
-   "listed": "2026-12-16",
-   "only_canada_and_mexico": true,
-   "posting_says": "TN: “This role is eligible for TN sponsorship.”",
-   "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-team-lead-family-medicine-st-augustine-rn?utm_source=github&utm_medium=nurse-visa-list"
   },
   {
    "employer": "Mayo Clinic",
@@ -615,6 +675,16 @@
   },
   {
    "employer": "Mayo Clinic",
+   "title": "Registered Nurse - Operating Room - RN",
+   "place": "Eau Claire, WI",
+   "pay": "$36.28/hr",
+   "listed": "2026-12-14",
+   "only_canada_and_mexico": true,
+   "posting_says": "TN: “This role is eligible for TN sponsorship.”",
+   "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-operating-room-rn?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "employer": "Mayo Clinic",
    "title": "Registered Nurse - Float Pool, Nights - RN",
    "place": "Phoenix, AZ",
    "pay": null,
@@ -622,16 +692,6 @@
    "only_canada_and_mexico": true,
    "posting_says": "TN: “This role is eligible for TN sponsorship.”",
    "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-float-pool-nights-rn?utm_source=github&utm_medium=nurse-visa-list"
-  },
-  {
-   "employer": "Mayo Clinic",
-   "title": "Nursing Supervisor - General Med/Surg",
-   "place": "Mankato, MN",
-   "pay": "$101,961–$153,108/yr",
-   "listed": "2026-12-14",
-   "only_canada_and_mexico": true,
-   "posting_says": "TN: “This role is eligible for TN sponsorship.”",
-   "url": "https://nursingjobs.now/jobs/mayo-clinic/nursing-supervisor-general-med-surg?utm_source=github&utm_medium=nurse-visa-list"
   },
   {
    "employer": "Lurie Children's Hospital of Chicago",
@@ -845,16 +905,6 @@
   },
   {
    "employer": "Mayo Clinic",
-   "title": "Registered Nurse - Infection Prevention Coordinator - RN",
-   "place": "Phoenix, AZ",
-   "pay": "$93,392–$140,130/yr",
-   "listed": "2026-12-08",
-   "only_canada_and_mexico": true,
-   "posting_says": "TN: “This role is eligible for TN sponsorship.”",
-   "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-infection-prevention-coordinator-rn?utm_source=github&utm_medium=nurse-visa-list"
-  },
-  {
-   "employer": "Mayo Clinic",
    "title": "Registered Nurse - Ambulatory Urology - RN",
    "place": "Phoenix, AZ",
    "pay": null,
@@ -915,16 +965,6 @@
   },
   {
    "employer": "Mayo Clinic",
-   "title": "Registered Nurse - Family Medicine - RN",
-   "place": "Menomonie, WI and 1 more",
-   "pay": "$33.93–$66.84/hr",
-   "listed": "2026-12-07",
-   "only_canada_and_mexico": true,
-   "posting_says": "TN: “This role is eligible for TN sponsorship.”",
-   "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-family-medicine-rn?utm_source=github&utm_medium=nurse-visa-list"
-  },
-  {
-   "employer": "Mayo Clinic",
    "title": "Registered Nurse – Radiation Oncology - RN",
    "place": "Rochester, MN",
    "pay": "$35.84–$58.84/hr",
@@ -975,16 +1015,6 @@
   },
   {
    "employer": "Mayo Clinic",
-   "title": "Registered Nurse - Inpatient Resource Team - RN",
-   "place": "La Crosse, WI",
-   "pay": "$36.78/hr",
-   "listed": "2026-12-04",
-   "only_canada_and_mexico": true,
-   "posting_says": "TN: “This role is eligible for TN sponsorship.”",
-   "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-inpatient-resource-team-rn?utm_source=github&utm_medium=nurse-visa-list"
-  },
-  {
-   "employer": "Mayo Clinic",
    "title": "Registered Nurse – Ei 35 Neonatal ICU - RN",
    "place": "Rochester, MN",
    "pay": "$43.84–$66.84/hr",
@@ -1002,16 +1032,6 @@
    "only_canada_and_mexico": true,
    "posting_says": "TN: “This role is eligible for TN sponsorship.”",
    "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-inpatient-surgical-nights-rn?utm_source=github&utm_medium=nurse-visa-list"
-  },
-  {
-   "employer": "Mayo Clinic",
-   "title": "Registered Nurse - Ambulatory Float Pool - RN",
-   "place": "Scottsdale, AZ",
-   "pay": null,
-   "listed": "2026-12-03",
-   "only_canada_and_mexico": true,
-   "posting_says": "TN: “This role is eligible for TN sponsorship.”",
-   "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-ambulatory-float-pool-rn?utm_source=github&utm_medium=nurse-visa-list"
   },
   {
    "employer": "Lurie Children's Hospital of Chicago",
@@ -1155,6 +1175,16 @@
   },
   {
    "employer": "Mayo Clinic",
+   "title": "Registered Nurse - Medical Telemetry/Progressive Care - RN",
+   "place": "Eau Claire, WI",
+   "pay": "$36.78/hr",
+   "listed": "2026-11-24",
+   "only_canada_and_mexico": true,
+   "posting_says": "TN: “This role is eligible for TN sponsorship.”",
+   "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-medical-telemetry-progressive-care-rn?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "employer": "Mayo Clinic",
    "title": "Registered Nurse - Ambulatory Neurology: Multiple Sclerosis & Auto-Immune Clinic - RN",
    "place": "Rochester, MN",
    "pay": "$35.84–$58.84/hr",
@@ -1252,16 +1282,6 @@
    "only_canada_and_mexico": false,
    "posting_says": "“Lurie Children's will consider visa sponsorship of qualified candidates for the registered nurse role, subject to all applicable law as well as business and budgetary limitations.”",
    "url": "https://nursingjobs.now/jobs/lurie-childrens/registered-nurse-rn-picu?utm_source=github&utm_medium=nurse-visa-list"
-  },
-  {
-   "employer": "Autumn Care of Waynesville",
-   "title": "Registered Nurse (RN)",
-   "place": "Haywood County, NC and 4 more",
-   "pay": "$40.00–$42.00/hr",
-   "listed": "2026-11-15",
-   "only_canada_and_mexico": false,
-   "posting_says": "Green card: “International Opportunities for RNs We also offer the opportunity for Visa Sponsorship to qualified International Registered Nurses.”",
-   "url": "https://nursingjobs.now/jobs/autumn-care-of-waynesville/registered-nurse-rn?utm_source=github&utm_medium=nurse-visa-list"
   }
  ]
 }

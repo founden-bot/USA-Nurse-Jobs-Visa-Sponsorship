@@ -7,7 +7,7 @@ description: "Green card visa for nationals of Mexico: open. The line, the NCLEX
 
 **The US gives green card visas to nationals of Mexico.** Nationals of Mexico are on neither of the two US lists that stopped immigrant visas in 2026: the 75-country pause, which a court has ended, and the suspension under Proclamation 10998.
 
-Updated Dec 29, 2026. [The whole route from Mexico, step by step](https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/mexico?utm_source=github&utm_medium=nurse-visa-list).
+Updated Dec 30, 2026. [The whole route from Mexico, step by step](https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/mexico?utm_source=github&utm_medium=nurse-visa-list).
 
 ## The facts
 
@@ -37,11 +37,11 @@ Some of the links are from our partners. We might earn a commission if you click
 
 ## Jobs for citizens of Mexico
 
-The TN visa has no line and is only for citizens of Canada and Mexico. [105 open nursing jobs offer it](../tn-visa-nurse-jobs.md).
+The TN visa has no line and is only for citizens of Canada and Mexico. [108 open nursing jobs offer it](../tn-visa-nurse-jobs.md).
 
 ## US nursing jobs whose posting offers a visa
 
-[21 are open today](../README.md#jobs-whose-posting-offers-a-visa), with the employer, the place and the pay.
+[20 are open today](../README.md#jobs-whose-posting-offers-a-visa), with the employer, the place and the pay.
 
 ## Paid work you can do from Mexico
 

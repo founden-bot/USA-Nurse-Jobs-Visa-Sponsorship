@@ -7,7 +7,7 @@ description: "Green card visa for nationals of the Gambia: suspended. The line, 
 
 **US green card visas are suspended for nationals of the Gambia.** Since January 1, 2026 the US gives no green card visas to nationals of the Gambia who are outside the US (Presidential Proclamation 10998), even with a job offer. It does not cover you if you had a valid visa on that date, or if you travel on the passport of a country that is not on the list. The government can also make an exception for one person. No end date is set.
 
-Updated Dec 29, 2026. [The whole route from the Gambia, step by step](https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/gambia?utm_source=github&utm_medium=nurse-visa-list).
+Updated Dec 30, 2026. [The whole route from the Gambia, step by step](https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/gambia?utm_source=github&utm_medium=nurse-visa-list).
 
 ## The facts
 
@@ -26,7 +26,7 @@ Some of the links are from our partners. We might earn a commission if you click
 
 ## US nursing jobs whose posting offers a visa
 
-[21 are open today](../README.md#jobs-whose-posting-offers-a-visa), with the employer, the place and the pay.
+[20 are open today](../README.md#jobs-whose-posting-offers-a-visa), with the employer, the place and the pay.
 
 ## Paid work you can do from the Gambia
 
