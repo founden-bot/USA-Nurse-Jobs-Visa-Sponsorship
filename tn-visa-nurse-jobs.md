@@ -1,11 +1,11 @@
 ---
 title: "TN Visa Nurse Jobs in the USA"
-description: "108 open US nursing jobs that offer the TN visa, for citizens of Canada and Mexico. Updated every day."
+description: "113 open US nursing jobs that offer the TN visa, for citizens of Canada and Mexico. Updated every day."
 ---
 
 # TN Visa Nurse Jobs in the USA
 
-**108 open US nursing jobs whose posting offers the TN visa, at Mayo Clinic, DaVita. Updated Dec 30, 2026.**
+**113 open US nursing jobs whose posting offers the TN visa, at Mayo Clinic, DaVita. Updated Dec 31, 2026.**
 
 The TN visa is only for citizens of Canada and Mexico. Nurses from other countries need another visa: [the jobs that offer one](README.md#jobs-whose-posting-offers-a-visa).
 
@@ -13,13 +13,19 @@ For your country: [Canada](countries/canada.md), [Mexico](countries/mexico.md).
 
 | Employer | Job | Where | Pay in the posting | Listed on |
 |---|---|---|---|---|
+| Mayo Clinic | [Registered Nurse - Pager RN - Nursing Support Team](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-pager-rn-nursing-support-team?utm_source=github&utm_medium=nurse-visa-list) | Mankato, MN | $43.84–$66.84/hr | Dec 30 |
+| Mayo Clinic | [Registered Nurse - Infusion -RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-infusion-rn?utm_source=github&utm_medium=nurse-visa-list) | Fairmont, MN | $35.84–$58.84/hr | Dec 30 |
+| Mayo Clinic | [Registered Nurse - Cardiovascular PCU - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-cardiovascular-pcu-rn?utm_source=github&utm_medium=nurse-visa-list) | Phoenix, AZ |  | Dec 30 |
+| Mayo Clinic | [Registered Nurse - Cardiac PCU - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-cardiac-pcu-rn?utm_source=github&utm_medium=nurse-visa-list) | Mankato, MN | $43.84–$66.84/hr | Dec 30 |
+| Mayo Clinic | [Registered Nurse - Cardiac Catheterization Laboratory - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-cardiac-catheterization-laboratory-rn?utm_source=github&utm_medium=nurse-visa-list) | Rochester, MN | $42.44–$65.44/hr | Dec 30 |
+| Mayo Clinic | [RN Case Manager- Case Management](https://nursingjobs.now/jobs/mayo-clinic/rn-case-manager-case-management?utm_source=github&utm_medium=nurse-visa-list) | Jacksonville, FL |  | Dec 30 |
+| Mayo Clinic | [Nurse Residency-Medical Surgical/Transitional Care-RN](https://nursingjobs.now/jobs/mayo-clinic/nurse-residency-medical-surgical-transitional-care-rn?utm_source=github&utm_medium=nurse-visa-list) | Sparta, WI | $36.78/hr | Dec 30 |
 | Mayo Clinic | [Registered Nurse - Vascular Access Team, PRN - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-vascular-access-team-prn-rn?utm_source=github&utm_medium=nurse-visa-list) | Jacksonville, FL |  | Dec 29 |
 | Mayo Clinic | [Registered Nurse - Progressive Care Unit, Part-Time - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-progressive-care-unit-part-time-rn?utm_source=github&utm_medium=nurse-visa-list) | Jacksonville, FL |  | Dec 29 |
 | Mayo Clinic | [Registered Nurse - Progressive Care Unit, PRN - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-progressive-care-unit-prn-rn?utm_source=github&utm_medium=nurse-visa-list) | Jacksonville, FL |  | Dec 29 |
 | Mayo Clinic | [Registered Nurse - Inpatient Medical, Nights - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-inpatient-medical-nights-rn?utm_source=github&utm_medium=nurse-visa-list) | Jacksonville, FL |  | Dec 29 |
 | Mayo Clinic | [Registered Nurse - Infusion Therapy Center- RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-infusion-therapy-center-rn?utm_source=github&utm_medium=nurse-visa-list) | Rochester, MN | $39.64–$62.64/hr | Dec 29 |
 | Mayo Clinic | [Registered Nurse - GI/Pulmonary Endoscopy, Part-Time - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-gi-pulmonary-endoscopy-part-time-rn?utm_source=github&utm_medium=nurse-visa-list) | Jacksonville, FL |  | Dec 29 |
-| Mayo Clinic | [Registered Nurse - Emergency Department, Swing - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-emergency-department-swing-rn?utm_source=github&utm_medium=nurse-visa-list) | Jacksonville, FL |  | Dec 29 |
 | Mayo Clinic | [Registered Nurse - Division of Public Health, Infectious Diseases, and Occupational Medicine (PHIDOM) - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-division-of-public-health-infectious-diseases-and-occupational-medicine?utm_source=github&utm_medium=nurse-visa-list) | Rochester, MN | $35.84–$58.84/hr | Dec 29 |
 | Mayo Clinic | [Registered Nurse - Cath Lab - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-cath-lab-rn?utm_source=github&utm_medium=nurse-visa-list) | Jacksonville, FL |  | Dec 29 |
 | Mayo Clinic | [Registered Nurse - Campus Emergency Response Team - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-campus-emergency-response-team-rn?utm_source=github&utm_medium=nurse-visa-list) | Jacksonville, FL |  | Dec 29 |
@@ -34,7 +40,6 @@ For your country: [Canada](countries/canada.md), [Mexico](countries/mexico.md).
 | Mayo Clinic | [Registered Nurse - Med/Surg Neuro/ENT, Nights - RN Part Time](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-med-surg-neuro-ent-nights-rn-part-time?utm_source=github&utm_medium=nurse-visa-list) | Phoenix, AZ |  | Dec 23 |
 | Mayo Clinic | [Registered Nurse - Ischemic Comp Cardiology Services PCU - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-ischemic-comp-cardiology-services-pcu-rn?utm_source=github&utm_medium=nurse-visa-list) | Rochester, MN | $43.84–$66.84/hr | Dec 23 |
 | Mayo Clinic | [Registered Nurse - Inpatient Surgical - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-inpatient-surgical-rn?utm_source=github&utm_medium=nurse-visa-list) | Jacksonville, FL |  | Dec 23 |
-| Mayo Clinic | [Registered Nurse - Emergency Department - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-emergency-department-rn?utm_source=github&utm_medium=nurse-visa-list) | Austin, MN and 5 more |  | Dec 23 |
 | Mayo Clinic | [Nursing Education Specialist - Surgical Services](https://nursingjobs.now/jobs/mayo-clinic/nursing-education-specialist-surgical-services?utm_source=github&utm_medium=nurse-visa-list) | La Crosse, WI | $108,202–$162,406/yr | Dec 23 |
 | Mayo Clinic | [Registered Nurse- Transplant RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-transplant-rn?utm_source=github&utm_medium=nurse-visa-list) | Rochester, MN and 1 more |  | Dec 22 |
 | Mayo Clinic | [Registered Nurse – Inpatient Psychiatry and Psychology](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-inpatient-psychiatry-and-psychology?utm_source=github&utm_medium=nurse-visa-list) | Eau Claire, WI | $36.78/hr | Dec 22 |
@@ -42,7 +47,6 @@ For your country: [Canada](countries/canada.md), [Mexico](countries/mexico.md).
 | Mayo Clinic | [Registered Nurse - Med/Surg - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-med-surg-rn?utm_source=github&utm_medium=nurse-visa-list) | Cannon Falls, MN and 3 more | $36.78–$66.84/hr | Dec 22 |
 | Mayo Clinic | [Registered Nurse - Hematology Oncology Clinic - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-hematology-oncology-clinic-rn?utm_source=github&utm_medium=nurse-visa-list) | Jacksonville, FL |  | Dec 22 |
 | Mayo Clinic | [Registered Nurse - Emergency Department, Nights - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-emergency-department-nights-rn?utm_source=github&utm_medium=nurse-visa-list) | Jacksonville, FL |  | Dec 22 |
-| Mayo Clinic | [Registered Nurse - Cardiac Catheterization Laboratory - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-cardiac-catheterization-laboratory-rn?utm_source=github&utm_medium=nurse-visa-list) | Rochester, MN | $42.44–$65.44/hr | Dec 22 |
 | Mayo Clinic | [Registered Nurse – Outpatient Cardiology: Valve Clinic - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-outpatient-cardiology-valve-clinic-rn?utm_source=github&utm_medium=nurse-visa-list) | Rochester, MN | $35.84–$58.84/hr | Dec 21 |
 | Mayo Clinic | [Registered Nurse Team Lead - Inpatient Medical - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-team-lead-inpatient-medical-rn?utm_source=github&utm_medium=nurse-visa-list) | Jacksonville, FL |  | Dec 21 |
 | Mayo Clinic | [Registered Nurse -Ambulatory- Breast and Melanoma Surgical Oncology - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-ambulatory-breast-and-melanoma-surgical-oncology-rn?utm_source=github&utm_medium=nurse-visa-list) | Rochester, MN | $35.84–$58.84/hr | Dec 21 |
@@ -50,16 +54,17 @@ For your country: [Canada](countries/canada.md), [Mexico](countries/mexico.md).
 | Mayo Clinic | [Registered Nurse - General/Plastic Surgery - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-general-plastic-surgery-rn?utm_source=github&utm_medium=nurse-visa-list) | Rochester, MN | $43.84–$66.84/hr | Dec 21 |
 | Mayo Clinic | [Registered Nurse - General Med/Surg - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-general-med-surg-rn?utm_source=github&utm_medium=nurse-visa-list) | Mankato, MN | $43.84–$66.84/hr | Dec 21 |
 | Mayo Clinic | [Registered Nurse - Cath Lab Prep and Recovery - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-cath-lab-prep-and-recovery-rn?utm_source=github&utm_medium=nurse-visa-list) | Jacksonville, FL |  | Dec 21 |
+| Mayo Clinic | [Registered Nurse - Orthopedic Operating Room Part-Time - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-orthopedic-operating-room-part-time-rn?utm_source=github&utm_medium=nurse-visa-list) | Jacksonville, FL |  | Dec 20 |
 | Mayo Clinic | [Registered Nurse - Pre-Op/PACU - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-pre-op-pacu-rn?utm_source=github&utm_medium=nurse-visa-list) | Jacksonville, FL |  | Dec 19 |
 | Mayo Clinic | [Registered Nurse - Plastics/Eyes Operating Room - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-plastics-eyes-operating-room-rn?utm_source=github&utm_medium=nurse-visa-list) | Jacksonville, FL |  | Dec 19 |
 | Mayo Clinic | [Registered Nurse - Transplant, Part-Time Nights - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-transplant-part-time-nights-rn?utm_source=github&utm_medium=nurse-visa-list) | Jacksonville, FL |  | Dec 18 |
 | Mayo Clinic | [Registered Nurse - Outpatient Dialysis - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-outpatient-dialysis-rn?utm_source=github&utm_medium=nurse-visa-list) | Rochester, MN | $39.64–$62.64/hr | Dec 18 |
 | Mayo Clinic | [Registered Nurse - Neurosurgery - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-neurosurgery-rn?utm_source=github&utm_medium=nurse-visa-list) | Phoenix, AZ |  | Dec 18 |
-| Mayo Clinic | [Registered Nurse - Medical Oncology Clinic - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-medical-oncology-clinic-rn?utm_source=github&utm_medium=nurse-visa-list) | Phoenix, AZ |  | Dec 18 |
 | Mayo Clinic | [Registered Nurse - Cardiothoracic Operating Room - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-cardiothoracic-operating-room-rn?utm_source=github&utm_medium=nurse-visa-list) | Jacksonville, FL |  | Dec 18 |
 | Mayo Clinic | [Team Lead Registered Nurse - Med/Surg - RN](https://nursingjobs.now/jobs/mayo-clinic/team-lead-registered-nurse-med-surg-rn?utm_source=github&utm_medium=nurse-visa-list) | New Prague, MN | $47.84–$70.84/hr | Dec 17 |
 | Mayo Clinic | [Registered Nurse – Gonda 15 Pre/Post - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-gonda-15-pre-post-rn?utm_source=github&utm_medium=nurse-visa-list) | Rochester, MN | $39.64–$62.64/hr | Dec 17 |
 | Mayo Clinic | [Registered Nurse - Med/Surg Ortho/Uro, Nights - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-med-surg-ortho-uro-nights-rn?utm_source=github&utm_medium=nurse-visa-list) | Phoenix, AZ |  | Dec 17 |
+| Mayo Clinic | [Registered Nurse - Inpatient Medical - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-inpatient-medical-rn?utm_source=github&utm_medium=nurse-visa-list) | Jacksonville, FL |  | Dec 17 |
 | Mayo Clinic | [Registered Nurse - Family Birth Center - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-family-birth-center-rn?utm_source=github&utm_medium=nurse-visa-list) | La Crosse, WI | $36.78/hr | Dec 17 |
 | Mayo Clinic | [Registered Nurse - Emergency Department - RN - Nights](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-emergency-department-rn-nights?utm_source=github&utm_medium=nurse-visa-list) | Phoenix, AZ |  | Dec 17 |
 | Mayo Clinic | [Registered Nurse - Cardiology Clinic - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-cardiology-clinic-rn?utm_source=github&utm_medium=nurse-visa-list) | Jacksonville, FL |  | Dec 17 |
