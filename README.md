@@ -142,6 +142,7 @@ Open to nurses outside the US. Each country page says which of them take a licen
 
 ## Guides
 
+- [Match shifts to your US state license](https://nursingjobs.now/shift-finder?license=rn&mode=travel&utm_source=github&utm_medium=nurse-visa-list): filter open travel, local and PRN RN shifts by active state or NLC compact
 - [Agencies that sponsor nurses](https://nursingjobs.now/agencies-that-sponsor-foreign-nurses?utm_source=github&utm_medium=nurse-visa-list): contract length, exam rules and who pays
 - [Rules by US state](https://nursingjobs.now/nclex-requirements-by-state-for-foreign-nurses?utm_source=github&utm_medium=nurse-visa-list): what each nursing board asks of nurses trained abroad
 - [What the NCLEX costs](https://nursingjobs.now/nclex-cost?utm_source=github&utm_medium=nurse-visa-list): every fee, from registration to results
