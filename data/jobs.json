@@ -1,7 +1,7 @@
 {
  "source": "NursingJobs.Now (https://nursingjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "jobs": [
   {
    "employer": "Mayo Clinic",
@@ -65,7 +65,7 @@
   },
   {
    "employer": "Mayo Clinic",
-   "title": "Nurse Residency-Medical Surgical/Transitional Care-RN",
+   "title": "Nurse Residency - Medical Surgical/Transitional Care - RN",
    "place": "Sparta, WI",
    "pay": "$36.78/hr",
    "listed": "2026-12-30",
@@ -92,16 +92,6 @@
    "only_canada_and_mexico": true,
    "posting_says": "TN: “This role is eligible for TN sponsorship.”",
    "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-progressive-care-unit-part-time-rn?utm_source=github&utm_medium=nurse-visa-list"
-  },
-  {
-   "employer": "Mayo Clinic",
-   "title": "Registered Nurse - Progressive Care Unit, PRN - RN",
-   "place": "Jacksonville, FL",
-   "pay": null,
-   "listed": "2026-12-29",
-   "only_canada_and_mexico": true,
-   "posting_says": "TN: “This role is eligible for TN sponsorship.”",
-   "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-progressive-care-unit-prn-rn?utm_source=github&utm_medium=nurse-visa-list"
   },
   {
    "employer": "Mayo Clinic",
@@ -175,16 +165,6 @@
   },
   {
    "employer": "Mayo Clinic",
-   "title": "Registered Nurse - Pain Procedural - RN",
-   "place": "Eau Claire, WI",
-   "pay": "$33.93/hr",
-   "listed": "2026-12-28",
-   "only_canada_and_mexico": true,
-   "posting_says": "TN: “This role is eligible for TN sponsorship.”",
-   "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-pain-procedural-rn?utm_source=github&utm_medium=nurse-visa-list"
-  },
-  {
-   "employer": "Mayo Clinic",
    "title": "Registered Nurse - Medical ICU - RN",
    "place": "Rochester, MN",
    "pay": "$43.84–$66.84/hr",
@@ -215,6 +195,16 @@
   },
   {
    "employer": "Outfield Healthcare Partners",
+   "title": "Registered Nurse U.S Sponsorship",
+   "place": "Cancún",
+   "pay": null,
+   "listed": "2026-12-27",
+   "only_canada_and_mexico": true,
+   "posting_says": "TN: “We are currently sponsoring TN Visa's for eligible nurses to work here in the United States.”",
+   "url": "https://nursingjobs.now/jobs/outfield-healthcare-partners/registered-nurse-u-s-sponsorship?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "employer": "Outfield Healthcare Partners",
    "title": "Registered Nurse TN Visa US",
    "place": "Guadalajara",
    "pay": null,
@@ -236,7 +226,7 @@
   {
    "employer": "Saber Health Group",
    "title": "Registered Nurse (RN)",
-   "place": "Kingsport, TN and 199 more",
+   "place": "Kingsport, TN and 198 more",
    "pay": null,
    "listed": "2026-12-23",
    "only_canada_and_mexico": false,
@@ -302,16 +292,6 @@
    "only_canada_and_mexico": true,
    "posting_says": "TN: “This role is eligible for TN sponsorship.”",
    "url": "https://nursingjobs.now/jobs/mayo-clinic/nursing-education-specialist-surgical-services?utm_source=github&utm_medium=nurse-visa-list"
-  },
-  {
-   "employer": "Lurie Children's Hospital of Chicago",
-   "title": "RN I, Ambulatory Infusion Center, Schaumburg",
-   "place": "Schaumburg, IL",
-   "pay": "$39.00–$64.35/hr",
-   "listed": "2026-12-23",
-   "only_canada_and_mexico": false,
-   "posting_says": "“Lurie Children's will consider visa sponsorship of qualified candidates for the registered nurse role, subject to all applicable law as well as business and budgetary limitations.”",
-   "url": "https://nursingjobs.now/jobs/lurie-childrens/rn-i-ambulatory-infusion-center-schaumburg?utm_source=github&utm_medium=nurse-visa-list"
   },
   {
    "employer": "Mayo Clinic",
@@ -432,16 +412,6 @@
    "only_canada_and_mexico": true,
    "posting_says": "TN: “This role is eligible for TN sponsorship.”",
    "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-general-med-surg-rn?utm_source=github&utm_medium=nurse-visa-list"
-  },
-  {
-   "employer": "Mayo Clinic",
-   "title": "Registered Nurse - Cath Lab Prep and Recovery - RN",
-   "place": "Jacksonville, FL",
-   "pay": null,
-   "listed": "2026-12-21",
-   "only_canada_and_mexico": true,
-   "posting_says": "TN: “This role is eligible for TN sponsorship.”",
-   "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-cath-lab-prep-and-recovery-rn?utm_source=github&utm_medium=nurse-visa-list"
   },
   {
    "employer": "Lurie Children's Hospital of Chicago",
@@ -692,6 +662,16 @@
    "only_canada_and_mexico": true,
    "posting_says": "TN: “This role is eligible for TN sponsorship.”",
    "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-float-pool-seasonal-rn?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "employer": "Mayo Clinic",
+   "title": "Registered Nurse - Cath Lab Prep and Recovery - RN",
+   "place": "Jacksonville, FL",
+   "pay": null,
+   "listed": "2026-12-16",
+   "only_canada_and_mexico": true,
+   "posting_says": "TN: “This role is eligible for TN sponsorship.”",
+   "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-cath-lab-prep-and-recovery-rn?utm_source=github&utm_medium=nurse-visa-list"
   },
   {
    "employer": "Mayo Clinic",
