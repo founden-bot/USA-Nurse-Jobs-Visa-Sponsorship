@@ -7,7 +7,7 @@ description: "Green card visa for nationals of the Philippines: open. The line, 
 
 **The US gives green card visas to nationals of the Philippines.** Nationals of the Philippines are on neither of the two US lists that stopped immigrant visas in 2026: the 75-country pause, which a court has ended, and the suspension under Proclamation 10998.
 
-Updated Jan 1, 2027. [The whole route from the Philippines, step by step](https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/philippines?utm_source=github&utm_medium=nurse-visa-list).
+Updated Jan 2, 2027. [The whole route from the Philippines, step by step](https://nursingjobs.now/nursing-jobs-in-usa-for-international-nurses/philippines?utm_source=github&utm_medium=nurse-visa-list).
 
 ## The facts
 
@@ -44,7 +44,7 @@ Some of the links are from our partners. We might earn a commission if you click
 
 ## US nursing jobs whose posting offers a visa
 
-[20 are open today](../README.md#jobs-whose-posting-offers-a-visa), with the employer, the place and the pay.
+[21 are open today](../README.md#jobs-whose-posting-offers-a-visa), with the employer, the place and the pay.
 
 ## Paid work you can do from the Philippines
 

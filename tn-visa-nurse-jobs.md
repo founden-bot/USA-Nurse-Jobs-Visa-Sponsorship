@@ -1,11 +1,11 @@
 ---
 title: "TN Visa Nurse Jobs in the USA"
-description: "112 open US nursing jobs that offer the TN visa, for citizens of Canada and Mexico. Updated every day."
+description: "114 open US nursing jobs that offer the TN visa, for citizens of Canada and Mexico. Updated every day."
 ---
 
 # TN Visa Nurse Jobs in the USA
 
-**112 open US nursing jobs whose posting offers the TN visa, at Mayo Clinic, Outfield Healthcare Partners, DaVita. Updated Jan 1, 2027.**
+**114 open US nursing jobs whose posting offers the TN visa, at Mayo Clinic, DaVita, Outfield Healthcare Partners. Updated Jan 2, 2027.**
 
 The TN visa is only for citizens of Canada and Mexico. Nurses from other countries need another visa: [the jobs that offer one](README.md#jobs-whose-posting-offers-a-visa).
 
@@ -13,6 +13,8 @@ For your country: [Canada](countries/canada.md), [Mexico](countries/mexico.md).
 
 | Employer | Job | Where | Pay in the posting | Listed on |
 |---|---|---|---|---|
+| Mayo Clinic | [Registered Nurse - Neurosurgery Operating Room - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-neurosurgery-operating-room-rn?utm_source=github&utm_medium=nurse-visa-list) | Jacksonville, FL |  | Jan 1 |
+| Mayo Clinic | [Nurse Residency - New Grad RN](https://nursingjobs.now/jobs/mayo-clinic/nurse-residency-new-grad-rn?utm_source=github&utm_medium=nurse-visa-list) | Rochester, MN | $35.84–$66.84/hr | Jan 1 |
 | Mayo Clinic | [Registered Nurse - Pager RN - Nursing Support Team](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-pager-rn-nursing-support-team?utm_source=github&utm_medium=nurse-visa-list) | Mankato, MN | $43.84–$66.84/hr | Dec 30 |
 | Mayo Clinic | [Registered Nurse - Infusion -RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-infusion-rn?utm_source=github&utm_medium=nurse-visa-list) | Fairmont, MN | $35.84–$58.84/hr | Dec 30 |
 | Mayo Clinic | [Registered Nurse - Cardiovascular PCU - RN](https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-cardiovascular-pcu-rn?utm_source=github&utm_medium=nurse-visa-list) | Phoenix, AZ |  | Dec 30 |

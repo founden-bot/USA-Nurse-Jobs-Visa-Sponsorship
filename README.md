@@ -2,7 +2,7 @@
 
 For nurses trained outside the United States: the US recruiters that sponsor you, the open nursing jobs whose own posting offers a visa, and what holds for your country today.
 
-**6 recruiters, 20 jobs with a visa for any nationality, 112 for Canadian and Mexican citizens, 33 countries. Updated Jan 1, 2027.**
+**6 recruiters, 21 jobs with a visa for any nationality, 114 for Canadian and Mexican citizens, 33 countries. Updated Jan 2, 2027.**
 
 - Few US nursing jobs say that they offer a visa. Most nurses from abroad come through a recruiter that files the green card petition (EB-3) for them.
 - MedPro International, Avant Healthcare Professionals, Elite365 International Nursing take you before you have passed the NCLEX.
@@ -67,6 +67,7 @@ Read every night from the employers' own job sites. A job is taken off when the 
 
 | Employer | Job | Where | Pay in the posting | Visa it names | Listed on |
 |---|---|---|---|---|---|
+| Lurie Children's Hospital of Chicago | [Registered Nurse (RN) PICU](https://nursingjobs.now/jobs/lurie-childrens/registered-nurse-rn-picu?utm_source=github&utm_medium=nurse-visa-list) | Streeterville, IL | $39.00–$64.35/hr | Not named | Dec 30 |
 | Outfield Healthcare Partners | [Registered Nurse TN Visa US](https://nursingjobs.now/jobs/outfield-healthcare-partners/registered-nurse-tn-visa-us?utm_source=github&utm_medium=nurse-visa-list) | Guadalajara |  | Not named | Dec 27 |
 | Saber Health Group | [Registered Nurse (RN)](https://nursingjobs.now/jobs/saber-health-group/registered-nurse-rn?utm_source=github&utm_medium=nurse-visa-list) | Kingsport, TN and 198 more |  | Green card | Dec 23 |
 | Lurie Children's Hospital of Chicago | [Registered Nurse (RN) Resource/Float](https://nursingjobs.now/jobs/lurie-childrens/registered-nurse-rn-resource-float?utm_source=github&utm_medium=nurse-visa-list) | Streeterville, IL | $39.00–$64.35/hr | Not named | Dec 21 |
@@ -88,7 +89,7 @@ Read every night from the employers' own job sites. A job is taken off when the 
 | Lurie Children's Hospital of Chicago | [Registered Nurse, Dermatology](https://nursingjobs.now/jobs/lurie-childrens/registered-nurse-dermatology?utm_source=github&utm_medium=nurse-visa-list) | Streeterville, IL | $36.00–$59.40/hr | Not named | Dec 1 |
 | BrightStar Care of Metro San Antonio | [Full-Time Home Health LVN $40.00](https://nursingjobs.now/jobs/brightstar-care-of-metro-san-antonio/full-time-home-health-lvn-40-00?utm_source=github&utm_medium=nurse-visa-list) | San Antonio, TX | $40/hr | H-1B, Green card | Nov 20 |
 
-Citizens of Canada and Mexico: [112 more jobs offer the TN visa](tn-visa-nurse-jobs.md).
+Citizens of Canada and Mexico: [114 more jobs offer the TN visa](tn-visa-nurse-jobs.md).
 
 ## By country
 

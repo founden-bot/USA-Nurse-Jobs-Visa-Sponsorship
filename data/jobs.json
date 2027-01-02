@@ -1,8 +1,28 @@
 {
  "source": "NursingJobs.Now (https://nursingjobs.now)",
  "license": "CC BY 4.0",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "jobs": [
+  {
+   "employer": "Mayo Clinic",
+   "title": "Registered Nurse - Neurosurgery Operating Room - RN",
+   "place": "Jacksonville, FL",
+   "pay": null,
+   "listed": "2027-01-01",
+   "only_canada_and_mexico": true,
+   "posting_says": "TN: “This role is eligible for TN sponsorship.”",
+   "url": "https://nursingjobs.now/jobs/mayo-clinic/registered-nurse-neurosurgery-operating-room-rn?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "employer": "Mayo Clinic",
+   "title": "Nurse Residency - New Grad RN",
+   "place": "Rochester, MN",
+   "pay": "$35.84–$66.84/hr",
+   "listed": "2027-01-01",
+   "only_canada_and_mexico": true,
+   "posting_says": "TN: “This role is eligible for TN sponsorship.”",
+   "url": "https://nursingjobs.now/jobs/mayo-clinic/nurse-residency-new-grad-rn?utm_source=github&utm_medium=nurse-visa-list"
+  },
   {
    "employer": "Mayo Clinic",
    "title": "Registered Nurse - Pager RN - Nursing Support Team",
@@ -72,6 +92,16 @@
    "only_canada_and_mexico": true,
    "posting_says": "TN: “This role is eligible for TN sponsorship.”",
    "url": "https://nursingjobs.now/jobs/mayo-clinic/nurse-residency-medical-surgical-transitional-care-rn?utm_source=github&utm_medium=nurse-visa-list"
+  },
+  {
+   "employer": "Lurie Children's Hospital of Chicago",
+   "title": "Registered Nurse (RN) PICU",
+   "place": "Streeterville, IL",
+   "pay": "$39.00–$64.35/hr",
+   "listed": "2026-12-30",
+   "only_canada_and_mexico": false,
+   "posting_says": "“Lurie Children's will consider visa sponsorship of qualified candidates for the registered nurse role, subject to all applicable law as well as business and budgetary limitations.”",
+   "url": "https://nursingjobs.now/jobs/lurie-childrens/registered-nurse-rn-picu?utm_source=github&utm_medium=nurse-visa-list"
   },
   {
    "employer": "Mayo Clinic",
